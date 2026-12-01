@@ -1,0 +1,2 @@
+ALTER TABLE public.talvo_transactions ADD COLUMN IF NOT EXISTS external_id text;
+CREATE UNIQUE INDEX IF NOT EXISTS talvo_transactions_workspace_external_id_key ON public.talvo_transactions (workspace_id, external_id);

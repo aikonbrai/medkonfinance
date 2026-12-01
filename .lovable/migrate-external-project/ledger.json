@@ -1,0 +1,10 @@
+[
+ {"capability":"code","source":"React+Vite SPA (react-router HashRouter)","outcome":"Ported to TanStack Start routes under src/routes/_talvo","status":"verified","next_action":null},
+ {"capability":"schema","source":"supabase/migrations talvo_*","outcome":"Recreated in Lovable Cloud with grants + RLS","status":"verified","next_action":null},
+ {"capability":"records","source":"source Supabase project","outcome":"migrate","status":"pending","next_action":"User to export talvo_* tables as CSV"},
+ {"capability":"auth identities","source":"Supabase Auth email/password","outcome":"Lovable Cloud email auth; invited memberships link by verified email; first access via password reset link","status":"pending","next_action":"User export (email + user id) needed"},
+ {"capability":"authorization","source":"talvo_memberships roles + JWT app_metadata","outcome":"Preserved in server handlers + RLS","status":"verified","next_action":null},
+ {"capability":"storage","source":"talvo-media private bucket","outcome":"Bucket + policies recreated","status":"implemented","next_action":"File bytes pending with records"},
+ {"capability":"edge functions","source":"talvo-api, talvo-workspace, talvo-media","outcome":"Ported to /api/public/talvo/$fn server route","status":"verified","next_action":null},
+ {"capability":"AI (@google/genai)","source":"dependency only, unused","outcome":"dropped","status":"accepted","next_action":null}
+]
