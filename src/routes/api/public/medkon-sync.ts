@@ -1,1 +1,76 @@
-aW1wb3J0IHsgY3JlYXRlRmlsZVJvdXRlIH0gZnJvbSAiQHRhbnN0YWNrL3JlYWN0LXJvdXRlciI7CmltcG9ydCB7IHogfSBmcm9tICJ6b2QiOwppbXBvcnQgeyBjYW5vbmljYWxGaW5hbmNpYWwsIGlzUmVhbERhdGUsIE1BWF9BQlNfQ0VOVFMsIHRvSHR0cCwgdHlwZSBJbmdlc3RSZXN1bHQgfSBmcm9tICJAL3NlcnZlci9tZWRrb24vcnVsZXMiOwoKY29uc3QgdGV4dCA9IChtYXg6IG51bWJlcikgPT4gei5zdHJpbmcoKS50cmltKCkubWF4KG1heCk7Ci8vIHYxIGNvbnRyYWN0IHVuY2hhbmdlZDsgYHNldHRsZWRgIGFuZCBgcGF5bWVudE1ldGhvZGAgYXJlIG9wdGlvbmFsIHYxLjEgYWRkaXRpb25zLgpjb25zdCBCb2R5ID0gei5vYmplY3QoewogIGV4dGVybmFsSWQ6IHRleHQoMTIwKS5taW4oMSkucmVnZXgoL15tZWRrb246KHNhbGV8cmVmdW5kKTpbQS1aYS16MC05Xy1dKyQvKSwKICBvcmRlck5vOiB6Lm51bWJlcigpLmludCgpLnBvc2l0aXZlKCksCiAga2luZDogei5lbnVtKFsic2FsZSIsICJyZWZ1bmQiXSksCiAgYW1vdW50Q2VudHM6IHoubnVtYmVyKCkuaW50KCkucmVmaW5lKChuKSA9PiBuICE9PSAwICYmIE1hdGguYWJzKG4pIDw9IE1BWF9BQlNfQ0VOVFMpLAogIGRhdGU6IHouc3RyaW5nKCkucmVmaW5lKGlzUmVhbERhdGUpLAogIGRlc2NyaXB0aW9uOiB0ZXh0KDIwMCkubWluKDEpLAogIHN1YmxhYmVsOiB0ZXh0KDIwMCkuZGVmYXVsdCgiIiksCiAgY2F0ZWdvcnk6IHRleHQoODApLm1pbigxKSwKICBhY2NvdW50TGFiZWw6IHRleHQoMTIwKS5taW4oMSksCiAgc3RhdHVzOiB6LmVudW0oWyJwb3N0ZWQiLCAicGVuZGluZyJdKSwKICBzZXR0bGVkOiB6LmJvb2xlYW4oKS5kZWZhdWx0KGZhbHNlKSwKICBwYXltZW50TWV0aG9kOiB6LmVudW0oWyJwaXgiLCAiY2FzaCIsICJjcmVkaXRfY2FyZCIsICJkZWJpdF9jYXJkIiwgIm90aGVyIl0pLm9wdGlvbmFsKCksCn0pOwoKY29uc3QganNvbiA9IChzdGF0dXM6IG51bWJlciwgYm9keTogdW5rbm93bikgPT4gUmVzcG9uc2UuanNvbihib2R5LCB7IHN0YXR1cyB9KTsKCmFzeW5jIGZ1bmN0aW9uIGF1dGhvcml6ZWQocmVxdWVzdDogUmVxdWVzdCk6IFByb21pc2U8Ym9vbGVhbj4gewogIGNvbnN0IHNlY3JldCA9IHByb2Nlc3MuZW52WyJNRURLT05fU1lOQ19TRUNSRVQiXTsKICBpZiAoIXNlY3JldCkgcmV0dXJuIGZhbHNlOwogIGNvbnN0IG0gPSAvXkJlYXJlciAoXFMrKSQvLmV4ZWMocmVxdWVzdC5oZWFkZXJzLmdldCgiYXV0aG9yaXphdGlvbiIpID8/ICIiKTsKICBpZiAoIW0/LlsxXSkgcmV0dXJuIGZhbHNlOwogIGNvbnN0IHsgY3JlYXRlSGFzaCwgdGltaW5nU2FmZUVxdWFsIH0gPSBhd2FpdCBpbXBvcnQoIm5vZGU6Y3J5cHRvIik7CiAgY29uc3QgZCA9ICh2OiBzdHJpbmcpID0+IGNyZWF0ZUhhc2goInNoYTI1NiIpLnVwZGF0ZSh2LCAidXRmOCIpLmRpZ2VzdCgpOwogIHJldHVybiB0aW1pbmdTYWZlRXF1YWwoZChtWzFdKSwgZChzZWNyZXQpKTsKfQoKZXhwb3J0IGNvbnN0IFJvdXRlID0gY3JlYXRlRmlsZVJvdXRlKCIvYXBpL3B1YmxpYy9tZWRrb24tc3luYyIpKHsKICBzZXJ2ZXI6IHsKICAgIGhhbmRsZXJzOiB7CiAgICAgIFBPU1Q6IGFzeW5jICh7IHJlcXVlc3QgfSkgPT4gewogICAgICAgIGlmICghKGF3YWl0IGF1dGhvcml6ZWQocmVxdWVzdCkpKSByZXR1cm4ganNvbig0MDEsIHsgb2s6IGZhbHNlLCBlcnJvcjogIlVuYXV0aG9yaXplZCIgfSk7CgogICAgICAgIGNvbnN0IHBhcnNlZCA9IEJvZHkuc2FmZVBhcnNlKGF3YWl0IHJlcXVlc3QuanNvbigpLmNhdGNoKCgpID0+IG51bGwpKTsKICAgICAgICBpZiAoIXBhcnNlZC5zdWNjZXNzKSByZXR1cm4ganNvbig0MDAsIHsgb2s6IGZhbHNlLCBlcnJvcjogIkludmFsaWQgYm9keSIgfSk7CiAgICAgICAgY29uc3QgYiA9IHBhcnNlZC5kYXRhOwogICAgICAgIGlmICgoYi5raW5kID09PSAicmVmdW5kIikgIT09IChiLmFtb3VudENlbnRzIDwgMCkpIHJldHVybiBqc29uKDQwMCwgeyBvazogZmFsc2UsIGVycm9yOiAiSW52YWxpZCBhbW91bnQgc2lnbiIgfSk7CiAgICAgICAgaWYgKCFiLmV4dGVybmFsSWQuc3RhcnRzV2l0aChgbWVka29uOiR7Yi5raW5kfTpgKSkgcmV0dXJuIGpzb24oNDAwLCB7IG9rOiBmYWxzZSwgZXJyb3I6ICJleHRlcm5hbElkIGRvZXMgbm90IG1hdGNoIGtpbmQiIH0pOwoKICAgICAgICBjb25zdCB7IHN1cGFiYXNlQWRtaW4gfSA9IGF3YWl0IGltcG9ydCgiQC9pbnRlZ3JhdGlvbnMvc3VwYWJhc2UvY2xpZW50LnNlcnZlciIpOwogICAgICAgIGNvbnN0IHsgY3JlYXRlSGFzaCB9ID0gYXdhaXQgaW1wb3J0KCJub2RlOmNyeXB0byIpOwoKICAgICAgICBsZXQgd29ya3NwYWNlSWQgPSBwcm9jZXNzLmVudlsiTUVES09OX1dPUktTUEFDRV9JRCJdIHx8IG51bGw7CiAgICAgICAgaWYgKHdvcmtzcGFjZUlkKSB7CiAgICAgICAgICBjb25zdCB7IGRhdGEgfSA9IGF3YWl0IHN1cGFiYXNlQWRtaW4uZnJvbSgidGFsdm9fd29ya3NwYWNlcyIpLnNlbGVjdCgiaWQiKS5lcSgiaWQiLCB3b3Jrc3BhY2VJZCkubWF5YmVTaW5nbGUoKTsKICAgICAgICAgIGlmICghZGF0YSkgcmV0dXJuIGpzb24oNTAwLCB7IG9rOiBmYWxzZSwgZXJyb3I6ICJXb3Jrc3BhY2Ugbm90IGNvbmZpZ3VyZWQiIH0pOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICBjb25zdCB7IGRhdGEsIGVycm9yIH0gPSBhd2FpdCBzdXBhYmFzZUFkbWluLmZyb20oInRhbHZvX3dvcmtzcGFjZXMiKS5zZWxlY3QoImlkIikubGltaXQoMik7CiAgICAgICAgICBpZiAoZXJyb3IpIHJldHVybiBqc29uKDUwMCwgeyBvazogZmFsc2UsIGVycm9yOiAiU2VydmVyIGVycm9yIiB9KTsKICAgICAgICAgIGlmICghZGF0YSB8fCBkYXRhLmxlbmd0aCAhPT0gMSkgcmV0dXJuIGpzb24oNTAwLCB7IG9rOiBmYWxzZSwgZXJyb3I6ICJXb3Jrc3BhY2Ugbm90IGNvbmZpZ3VyZWQiIH0pOwogICAgICAgICAgd29ya3NwYWNlSWQgPSBkYXRhWzBdLmlkOwogICAgICAgIH0KCiAgICAgICAgY29uc3QgaGFzaCA9IGNyZWF0ZUhhc2goInNoYTI1NiIpLnVwZGF0ZShjYW5vbmljYWxGaW5hbmNpYWwoYikpLmRpZ2VzdCgiaGV4Iik7CiAgICAgICAgY29uc3QgeyBkYXRhLCBlcnJvciB9ID0gYXdhaXQgc3VwYWJhc2VBZG1pbi5ycGMoIm1lZGtvbl9pbmdlc3QiLCB7CiAgICAgICAgICBwX3dvcmtzcGFjZTogd29ya3NwYWNlSWQsIHBfZXh0ZXJuYWxfaWQ6IGIuZXh0ZXJuYWxJZCwgcF9vcmRlcl9ubzogYi5vcmRlck5vLCBwX2tpbmQ6IGIua2luZCwKICAgICAgICAgIHBfYW1vdW50X2NlbnRzOiBiLmFtb3VudENlbnRzLCBwX2RhdGU6IGIuZGF0ZSwgcF9kZXNjcmlwdGlvbjogYi5kZXNjcmlwdGlvbiwgcF9zdWJsYWJlbDogYi5zdWJsYWJlbCwKICAgICAgICAgIHBfY2F0ZWdvcnk6IGIuY2F0ZWdvcnksIHBfYWNjb3VudF9sYWJlbDogYi5hY2NvdW50TGFiZWwsIHBfc3RhdHVzOiBiLnN0YXR1cywgcF9zZXR0bGVkOiBiLnNldHRsZWQsCiAgICAgICAgICBwX3BheW1lbnRfbWV0aG9kOiBiLnBheW1lbnRNZXRob2QgPz8gbnVsbCwgcF9oYXNoOiBoYXNoLAogICAgICAgIH0gYXMgbmV2ZXIpOwogICAgICAgIGlmIChlcnJvciB8fCAhZGF0YSkgewogICAgICAgICAgY29uc29sZS5lcnJvcigibWVka29uX2luZ2VzdCBmYWlsZWQiLCBlcnJvcj8uY29kZSk7CiAgICAgICAgICByZXR1cm4ganNvbig1MDAsIHsgb2s6IGZhbHNlLCBlcnJvcjogIlNlcnZlciBlcnJvciIgfSk7CiAgICAgICAgfQogICAgICAgIGNvbnN0IHsgc3RhdHVzLCBib2R5IH0gPSB0b0h0dHAoZGF0YSBhcyB1bmtub3duIGFzIEluZ2VzdFJlc3VsdCk7CiAgICAgICAgcmV0dXJuIGpzb24oc3RhdHVzLCBib2R5KTsKICAgICAgfSwKICAgIH0sCiAgfSwKfSk7Cg==
+import { createFileRoute } from "@tanstack/react-router";
+import { z } from "zod";
+import { canonicalFinancial, isRealDate, MAX_ABS_CENTS, toHttp, type IngestResult } from "@/server/medkon/rules";
+
+const text = (max: number) => z.string().trim().max(max);
+// v1 contract unchanged; `settled` and `paymentMethod` are optional v1.1 additions.
+const Body = z.object({
+  externalId: text(120).min(1).regex(/^medkon:(sale|refund):[A-Za-z0-9_-]+$/),
+  orderNo: z.number().int().positive(),
+  kind: z.enum(["sale", "refund"]),
+  amountCents: z.number().int().refine((n) => n !== 0 && Math.abs(n) <= MAX_ABS_CENTS),
+  date: z.string().refine(isRealDate),
+  description: text(200).min(1),
+  sublabel: text(200).default(""),
+  category: text(80).min(1),
+  accountLabel: text(120).min(1),
+  status: z.enum(["posted", "pending"]),
+  settled: z.boolean().default(false),
+  paymentMethod: z.enum(["pix", "cash", "credit_card", "debit_card", "other"]).optional(),
+});
+
+const json = (status: number, body: unknown) => Response.json(body, { status });
+
+async function authorized(request: Request): Promise<boolean> {
+  const secret = process.env["MEDKON_SYNC_SECRET"];
+  if (!secret) return false;
+  const m = /^Bearer (\S+)$/.exec(request.headers.get("authorization") ?? "");
+  if (!m?.[1]) return false;
+  const { createHash, timingSafeEqual } = await import("node:crypto");
+  const d = (v: string) => createHash("sha256").update(v, "utf8").digest();
+  return timingSafeEqual(d(m[1]), d(secret));
+}
+
+export const Route = createFileRoute("/api/public/medkon-sync")({
+  server: {
+    handlers: {
+      POST: async ({ request }) => {
+        if (!(await authorized(request))) return json(401, { ok: false, error: "Unauthorized" });
+
+        const parsed = Body.safeParse(await request.json().catch(() => null));
+        if (!parsed.success) return json(400, { ok: false, error: "Invalid body" });
+        const b = parsed.data;
+        if ((b.kind === "refund") !== (b.amountCents < 0)) return json(400, { ok: false, error: "Invalid amount sign" });
+        if (!b.externalId.startsWith(`medkon:${b.kind}:`)) return json(400, { ok: false, error: "externalId does not match kind" });
+
+        const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
+        const { createHash } = await import("node:crypto");
+
+        let workspaceId = process.env["MEDKON_WORKSPACE_ID"] || null;
+        if (workspaceId) {
+          const { data } = await supabaseAdmin.from("talvo_workspaces").select("id").eq("id", workspaceId).maybeSingle();
+          if (!data) return json(500, { ok: false, error: "Workspace not configured" });
+        } else {
+          const { data, error } = await supabaseAdmin.from("talvo_workspaces").select("id").limit(2);
+          if (error) return json(500, { ok: false, error: "Server error" });
+          if (!data || data.length !== 1) return json(500, { ok: false, error: "Workspace not configured" });
+          workspaceId = data[0].id;
+        }
+
+        const hash = createHash("sha256").update(canonicalFinancial(b)).digest("hex");
+        const { data, error } = await supabaseAdmin.rpc("medkon_ingest", {
+          p_workspace: workspaceId, p_external_id: b.externalId, p_order_no: b.orderNo, p_kind: b.kind,
+          p_amount_cents: b.amountCents, p_date: b.date, p_description: b.description, p_sublabel: b.sublabel,
+          p_category: b.category, p_account_label: b.accountLabel, p_status: b.status, p_settled: b.settled,
+          p_payment_method: b.paymentMethod ?? null, p_hash: hash,
+        } as never);
+        if (error || !data) {
+          console.error("medkon_ingest failed", error?.code);
+          return json(500, { ok: false, error: "Server error" });
+        }
+        const { status, body } = toHttp(data as unknown as IngestResult);
+        return json(status, body);
+      },
+    },
+  },
+});

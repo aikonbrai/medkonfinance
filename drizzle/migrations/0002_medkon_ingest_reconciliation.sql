@@ -1,1 +1,110 @@
-QUxURVIgVEFCTEUgcHVibGljLnRhbHZvX3RyYW5zYWN0aW9ucwogIEFERCBDT0xVTU4gSUYgTk9UIEVYSVNUUyBzb3VyY2UgdGV4dCwKICBBREQgQ09MVU1OIElGIE5PVCBFWElTVFMgb3JkZXJfbm8gYmlnaW50LAogIEFERCBDT0xVTU4gSUYgTk9UIEVYSVNUUyBldmVudF9raW5kIHRleHQsCiAgQUREIENPTFVNTiBJRiBOT1QgRVhJU1RTIGFtb3VudF9jZW50cyBiaWdpbnQsCiAgQUREIENPTFVNTiBJRiBOT1QgRVhJU1RTIHBheWxvYWRfaGFzaCB0ZXh0LAogIEFERCBDT0xVTU4gSUYgTk9UIEVYSVNUUyBwYXltZW50X21ldGhvZCB0ZXh0LAogIEFERCBDT0xVTU4gSUYgTk9UIEVYSVNUUyBzZXR0bGVkX2F0IHRpbWVzdGFtcHR6LAogIEFERCBDT0xVTU4gSUYgTk9UIEVYSVNUUyBiYWxhbmNlX2FwcGxpZWQgYm9vbGVhbiBOT1QgTlVMTCBERUZBVUxUIGZhbHNlLAogIEFERCBDT0xVTU4gSUYgTk9UIEVYSVNUUyBpbnRlZ3JhdGlvbl9pc3N1ZSB0ZXh0OwpDUkVBVEUgSU5ERVggSUYgTk9UIEVYSVNUUyBpZHhfdGFsdm9fdHhfd3Nfb3JkZXIgT04gcHVibGljLnRhbHZvX3RyYW5zYWN0aW9ucyh3b3Jrc3BhY2VfaWQsIHNvdXJjZSwgb3JkZXJfbm8pOwoKQ1JFQVRFIFRBQkxFIHB1YmxpYy50YWx2b19pbnRlZ3JhdGlvbl9ldmVudHMgKAogIGlkIHV1aWQgUFJJTUFSWSBLRVkgREVGQVVMVCBnZW5fcmFuZG9tX3V1aWQoKSwKICB3b3Jrc3BhY2VfaWQgdXVpZCBOT1QgTlVMTCBSRUZFUkVOQ0VTIHB1YmxpYy50YWx2b193b3Jrc3BhY2VzKGlkKSBPTiBERUxFVEUgQ0FTQ0FERSwKICBzb3VyY2UgdGV4dCBOT1QgTlVMTCBERUZBVUxUICdtZWRrb24nLAogIGV4dGVybmFsX2lkIHRleHQgTk9UIE5VTEwsCiAgb3JkZXJfbm8gYmlnaW50LAogIGV2ZW50X2tpbmQgdGV4dCwKICBhbW91bnRfY2VudHMgYmlnaW50LAogIHJlc3VsdCB0ZXh0IE5PVCBOVUxMIENIRUNLIChyZXN1bHQgSU4gKCdjcmVhdGVkJywnZHVwbGljYXRlJywnY29uZmxpY3QnLCdyZWplY3RlZCcpKSwKICBkZXRhaWwgdGV4dCwKICB0cmFuc2FjdGlvbl9pZCB1dWlkLAogIGNyZWF0ZWRfYXQgdGltZXN0YW1wdHogTk9UIE5VTEwgREVGQVVMVCBub3coKQopOwpDUkVBVEUgSU5ERVggaWR4X3RhbHZvX2ludF9ldmVudHNfd3MgT04gcHVibGljLnRhbHZvX2ludGVncmF0aW9uX2V2ZW50cyh3b3Jrc3BhY2VfaWQsIGNyZWF0ZWRfYXQgREVTQyk7CkdSQU5UIFNFTEVDVCBPTiBwdWJsaWMudGFsdm9faW50ZWdyYXRpb25fZXZlbnRzIFRPIGF1dGhlbnRpY2F0ZWQ7CkdSQU5UIEFMTCBPTiBwdWJsaWMudGFsdm9faW50ZWdyYXRpb25fZXZlbnRzIFRPIHNlcnZpY2Vfcm9sZTsKQUxURVIgVEFCTEUgcHVibGljLnRhbHZvX2ludGVncmF0aW9uX2V2ZW50cyBFTkFCTEUgUk9XIExFVkVMIFNFQ1VSSVRZOwpDUkVBVEUgUE9MSUNZIHRhbHZvX2ludGVncmF0aW9uX2V2ZW50c19yZWFkIE9OIHB1YmxpYy50YWx2b19pbnRlZ3JhdGlvbl9ldmVudHMKICBGT1IgU0VMRUNUIFRPIGF1dGhlbnRpY2F0ZWQgVVNJTkcgKHdvcmtzcGFjZV9pZCA9IHB1YmxpYy50YWx2b19jdXJyZW50X3dvcmtzcGFjZV9pZCgpKTsKCkNSRUFURSBPUiBSRVBMQUNFIEZVTkNUSU9OIHB1YmxpYy5tZWRrb25faW5nZXN0KAogIHBfd29ya3NwYWNlIHV1aWQsIHBfZXh0ZXJuYWxfaWQgdGV4dCwgcF9vcmRlcl9ubyBiaWdpbnQsIHBfa2luZCB0ZXh0LCBwX2Ftb3VudF9jZW50cyBiaWdpbnQsCiAgcF9kYXRlIGRhdGUsIHBfZGVzY3JpcHRpb24gdGV4dCwgcF9zdWJsYWJlbCB0ZXh0LCBwX2NhdGVnb3J5IHRleHQsIHBfYWNjb3VudF9sYWJlbCB0ZXh0LAogIHBfc3RhdHVzIHRleHQsIHBfc2V0dGxlZCBib29sZWFuLCBwX3BheW1lbnRfbWV0aG9kIHRleHQsIHBfaGFzaCB0ZXh0CikgUkVUVVJOUyBqc29uYiBMQU5HVUFHRSBwbHBnc3FsIFNFQ1VSSVRZIERFRklORVIgU0VUIHNlYXJjaF9wYXRoID0gcHVibGljIEFTICQkCkRFQ0xBUkUKICB2X2V4aXN0aW5nIHJlY29yZDsgdl9zYWxlIHJlY29yZDsgdl9hY2MgdXVpZDsgdl9hY2NfY291bnQgaW50OyB2X2lzc3VlIHRleHQ7CiAgdl9yZWZ1bmRlZCBiaWdpbnQ7IHZfYXBwbHkgYm9vbGVhbjsgdl9pZCB1dWlkOyB2X2Ftb3VudCBudW1lcmljKDE0LDIpOwpCRUdJTgogIFBFUkZPUk0gcGdfYWR2aXNvcnlfeGFjdF9sb2NrKGhhc2h0ZXh0KHBfd29ya3NwYWNlOjp0ZXh0IHx8ICc6JyB8fCBwX2V4dGVybmFsX2lkKSk7CgogIFNFTEVDVCBpZCwgcGF5bG9hZF9oYXNoIElOVE8gdl9leGlzdGluZyBGUk9NIHRhbHZvX3RyYW5zYWN0aW9ucwogICBXSEVSRSB3b3Jrc3BhY2VfaWQgPSBwX3dvcmtzcGFjZSBBTkQgZXh0ZXJuYWxfaWQgPSBwX2V4dGVybmFsX2lkOwogIElGIEZPVU5EIFRIRU4KICAgIElGIHZfZXhpc3RpbmcucGF5bG9hZF9oYXNoIElTIE5PVCBESVNUSU5DVCBGUk9NIHBfaGFzaCBUSEVOCiAgICAgIElOU0VSVCBJTlRPIHRhbHZvX2ludGVncmF0aW9uX2V2ZW50cyh3b3Jrc3BhY2VfaWQsIGV4dGVybmFsX2lkLCBvcmRlcl9ubywgZXZlbnRfa2luZCwgYW1vdW50X2NlbnRzLCByZXN1bHQsIHRyYW5zYWN0aW9uX2lkKQogICAgICBWQUxVRVMgKHBfd29ya3NwYWNlLCBwX2V4dGVybmFsX2lkLCBwX29yZGVyX25vLCBwX2tpbmQsIHBfYW1vdW50X2NlbnRzLCAnZHVwbGljYXRlJywgdl9leGlzdGluZy5pZCk7CiAgICAgIFJFVFVSTiBqc29uYl9idWlsZF9vYmplY3QoJ3Jlc3VsdCcsJ2R1cGxpY2F0ZScsJ3RyYW5zYWN0aW9uSWQnLHZfZXhpc3RpbmcuaWQpOwogICAgRU5EIElGOwogICAgSU5TRVJUIElOVE8gdGFsdm9faW50ZWdyYXRpb25fZXZlbnRzKHdvcmtzcGFjZV9pZCwgZXh0ZXJuYWxfaWQsIG9yZGVyX25vLCBldmVudF9raW5kLCBhbW91bnRfY2VudHMsIHJlc3VsdCwgZGV0YWlsLCB0cmFuc2FjdGlvbl9pZCkKICAgIFZBTFVFUyAocF93b3Jrc3BhY2UsIHBfZXh0ZXJuYWxfaWQsIHBfb3JkZXJfbm8sIHBfa2luZCwgcF9hbW91bnRfY2VudHMsICdjb25mbGljdCcsICdEYWRvcyBkaWZlcmVudGVzIGRvIGxhbsOnYW1lbnRvIG9yaWdpbmFsJywgdl9leGlzdGluZy5pZCk7CiAgICBJTlNFUlQgSU5UTyB0YWx2b19hY3Rpdml0eV9sb2cod29ya3NwYWNlX2lkLCBhY3Rvcl9uYW1lLCBhY3Rvcl9pbml0aWFscywgbWVzc2FnZSwgdGFyZ2V0X3JvdXRlKQogICAgVkFMVUVTIChwX3dvcmtzcGFjZSwgJ01FREtPTicsICdNSycsICdDb25mbGl0byBkZSBpbnRlZ3Jhw6fDo28gbm8gcGVkaWRvICMnIHx8IHBfb3JkZXJfbm8gfHwgJyDigJQgbGFuw6dhbWVudG8gb3JpZ2luYWwgbWFudGlkbycsICcvaW50ZWdyYXRpb24nKTsKICAgIFJFVFVSTiBqc29uYl9idWlsZF9vYmplY3QoJ3Jlc3VsdCcsJ2NvbmZsaWN0JywndHJhbnNhY3Rpb25JZCcsdl9leGlzdGluZy5pZCk7CiAgRU5EIElGOwoKICBTRUxFQ1QgY291bnQoKiksIG1pbihpZDo6dGV4dCk6OnV1aWQgSU5UTyB2X2FjY19jb3VudCwgdl9hY2MgRlJPTSB0YWx2b19hY2NvdW50cwogICBXSEVSRSB3b3Jrc3BhY2VfaWQgPSBwX3dvcmtzcGFjZSBBTkQgbG93ZXIoYnRyaW0obmFtZSkpID0gbG93ZXIoYnRyaW0ocF9hY2NvdW50X2xhYmVsKSk7CiAgSUYgdl9hY2NfY291bnQgPSAwIFRIRU4gdl9hY2MgOj0gTlVMTDsgdl9pc3N1ZSA6PSAnYWNjb3VudF9ub3RfZm91bmQnOwogIEVMU0lGIHZfYWNjX2NvdW50ID4gMSBUSEVOIHZfYWNjIDo9IE5VTEw7IHZfaXNzdWUgOj0gJ2FjY291bnRfYW1iaWd1b3VzJzsKICBFTkQgSUY7CgogIHZfYXBwbHkgOj0gcF9zZXR0bGVkIEFORCBwX3N0YXR1cyA9ICdwb3N0ZWQnIEFORCB2X2FjYyBJUyBOT1QgTlVMTDsKCiAgSUYgcF9raW5kID0gJ3JlZnVuZCcgVEhFTgogICAgU0VMRUNUIGlkLCBhbW91bnRfY2VudHMsIGJhbGFuY2VfYXBwbGllZCwgYWNjb3VudF9pZCBJTlRPIHZfc2FsZSBGUk9NIHRhbHZvX3RyYW5zYWN0aW9ucwogICAgIFdIRVJFIHdvcmtzcGFjZV9pZCA9IHBfd29ya3NwYWNlIEFORCBzb3VyY2UgPSAnbWVka29uJyBBTkQgb3JkZXJfbm8gPSBwX29yZGVyX25vIEFORCBldmVudF9raW5kID0gJ3NhbGUnCiAgICAgTElNSVQgMTsKICAgIElGIE5PVCBGT1VORCBUSEVOCiAgICAgIElOU0VSVCBJTlRPIHRhbHZvX2ludGVncmF0aW9uX2V2ZW50cyh3b3Jrc3BhY2VfaWQsIGV4dGVybmFsX2lkLCBvcmRlcl9ubywgZXZlbnRfa2luZCwgYW1vdW50X2NlbnRzLCByZXN1bHQsIGRldGFpbCkKICAgICAgVkFMVUVTIChwX3dvcmtzcGFjZSwgcF9leHRlcm5hbF9pZCwgcF9vcmRlcl9ubywgcF9raW5kLCBwX2Ftb3VudF9jZW50cywgJ3JlamVjdGVkJywgJ3NhbGVfbm90X2ZvdW5kJyk7CiAgICAgIFJFVFVSTiBqc29uYl9idWlsZF9vYmplY3QoJ3Jlc3VsdCcsJ3JlamVjdGVkJywncmVhc29uJywnc2FsZV9ub3RfZm91bmQnKTsKICAgIEVORCBJRjsKICAgIFNFTEVDVCBjb2FsZXNjZShzdW0oLWFtb3VudF9jZW50cyksMCkgSU5UTyB2X3JlZnVuZGVkIEZST00gdGFsdm9fdHJhbnNhY3Rpb25zCiAgICAgV0hFUkUgd29ya3NwYWNlX2lkID0gcF93b3Jrc3BhY2UgQU5EIHNvdXJjZSA9ICdtZWRrb24nIEFORCBvcmRlcl9ubyA9IHBfb3JkZXJfbm8gQU5EIGV2ZW50X2tpbmQgPSAncmVmdW5kJzsKICAgIElGIHZfcmVmdW5kZWQgKyAoLXBfYW1vdW50X2NlbnRzKSA+IHZfc2FsZS5hbW91bnRfY2VudHMgVEhFTgogICAgICBJTlNFUlQgSU5UTyB0YWx2b19pbnRlZ3JhdGlvbl9ldmVudHMod29ya3NwYWNlX2lkLCBleHRlcm5hbF9pZCwgb3JkZXJfbm8sIGV2ZW50X2tpbmQsIGFtb3VudF9jZW50cywgcmVzdWx0LCBkZXRhaWwpCiAgICAgIFZBTFVFUyAocF93b3Jrc3BhY2UsIHBfZXh0ZXJuYWxfaWQsIHBfb3JkZXJfbm8sIHBfa2luZCwgcF9hbW91bnRfY2VudHMsICdyZWplY3RlZCcsICdyZWZ1bmRfZXhjZWVkc19zYWxlJyk7CiAgICAgIFJFVFVSTiBqc29uYl9idWlsZF9vYmplY3QoJ3Jlc3VsdCcsJ3JlamVjdGVkJywncmVhc29uJywncmVmdW5kX2V4Y2VlZHNfc2FsZScpOwogICAgRU5EIElGOwogICAgLS0gQ2FzaCBvbmx5IGxlYXZlcyB3aGVuIHRoZSBzYWxlJ3MgbW9uZXkgYWN0dWFsbHkgZW50ZXJlZDsgb3RoZXJ3aXNlIGl0IGNhbmNlbHMgYSByZWNlaXZhYmxlLgogICAgdl9hcHBseSA6PSB2X2FwcGx5IEFORCB2X3NhbGUuYmFsYW5jZV9hcHBsaWVkOwogIEVORCBJRjsKCiAgdl9hbW91bnQgOj0gcF9hbW91bnRfY2VudHM6Om51bWVyaWMgLyAxMDA7CiAgSU5TRVJUIElOVE8gdGFsdm9fdHJhbnNhY3Rpb25zKHdvcmtzcGFjZV9pZCwgZXh0ZXJuYWxfaWQsIHNvdXJjZSwgb3JkZXJfbm8sIGV2ZW50X2tpbmQsIGFtb3VudF9jZW50cywgcGF5bG9hZF9oYXNoLAogICAgcGF5bWVudF9tZXRob2QsIGFtb3VudCwgdHhfZGF0ZSwgZGVzY3JpcHRpb24sIHN1YmxhYmVsLCBjYXRlZ29yeSwgYWNjb3VudF9sYWJlbCwgYWNjb3VudF9pZCwgc3RhdHVzLAogICAgcmVjZWlwdF9zdGF0dXMsIHNldHRsZWRfYXQsIGJhbGFuY2VfYXBwbGllZCwgaW50ZWdyYXRpb25faXNzdWUpCiAgVkFMVUVTIChwX3dvcmtzcGFjZSwgcF9leHRlcm5hbF9pZCwgJ21lZGtvbicsIHBfb3JkZXJfbm8sIHBfa2luZCwgcF9hbW91bnRfY2VudHMsIHBfaGFzaCwKICAgIHBfcGF5bWVudF9tZXRob2QsIHZfYW1vdW50LCBwX2RhdGUsIHBfZGVzY3JpcHRpb24sIHBfc3VibGFiZWwsIHBfY2F0ZWdvcnksIHBfYWNjb3VudF9sYWJlbCwgdl9hY2MsIHBfc3RhdHVzLAogICAgJ25vdF9yZXF1aXJlZCcsIENBU0UgV0hFTiBwX3NldHRsZWQgVEhFTiBub3coKSBFTkQsIHZfYXBwbHksIHZfaXNzdWUpCiAgUkVUVVJOSU5HIGlkIElOVE8gdl9pZDsKCiAgSUYgdl9hcHBseSBUSEVOCiAgICBVUERBVEUgdGFsdm9fYWNjb3VudHMgU0VUIGJhbGFuY2UgPSBiYWxhbmNlICsgdl9hbW91bnQgV0hFUkUgaWQgPSB2X2FjYyBBTkQgd29ya3NwYWNlX2lkID0gcF93b3Jrc3BhY2U7CiAgRU5EIElGOwoKICBJTlNFUlQgSU5UTyB0YWx2b19hY3Rpdml0eV9sb2cod29ya3NwYWNlX2lkLCBhY3Rvcl9uYW1lLCBhY3Rvcl9pbml0aWFscywgbWVzc2FnZSwgdGFyZ2V0X3JvdXRlKQogIFZBTFVFUyAocF93b3Jrc3BhY2UsICdNRURLT04nLCAnTUsnLAogICAgQ0FTRSBXSEVOIHBfa2luZCA9ICdyZWZ1bmQnIFRIRU4gJ0VzdG9ybm8nIEVMU0UgJ1ZlbmRhJyBFTkQgfHwgJyBkbyBwZWRpZG8gIycgfHwgcF9vcmRlcl9ubyB8fCAnIHNpbmNyb25pemFkbyBkbyBNRURLT04nCiAgICB8fCBDQVNFIFdIRU4gdl9pc3N1ZSBJUyBOT1QgTlVMTCBUSEVOICcgKHNlbSBjb250YSBkZWZpbmlkYSknIEVMU0UgJycgRU5ELCAnL2ludGVncmF0aW9uJyk7CiAgSU5TRVJUIElOVE8gdGFsdm9faW50ZWdyYXRpb25fZXZlbnRzKHdvcmtzcGFjZV9pZCwgZXh0ZXJuYWxfaWQsIG9yZGVyX25vLCBldmVudF9raW5kLCBhbW91bnRfY2VudHMsIHJlc3VsdCwgZGV0YWlsLCB0cmFuc2FjdGlvbl9pZCkKICBWQUxVRVMgKHBfd29ya3NwYWNlLCBwX2V4dGVybmFsX2lkLCBwX29yZGVyX25vLCBwX2tpbmQsIHBfYW1vdW50X2NlbnRzLCAnY3JlYXRlZCcsIHZfaXNzdWUsIHZfaWQpOwoKICBSRVRVUk4ganNvbmJfYnVpbGRfb2JqZWN0KCdyZXN1bHQnLCdjcmVhdGVkJywndHJhbnNhY3Rpb25JZCcsdl9pZCwnYmFsYW5jZUFwcGxpZWQnLHZfYXBwbHksJ2lzc3VlJyx2X2lzc3VlKTsKRU5EICQkOwpSRVZPS0UgQUxMIE9OIEZVTkNUSU9OIHB1YmxpYy5tZWRrb25faW5nZXN0KHV1aWQsdGV4dCxiaWdpbnQsdGV4dCxiaWdpbnQsZGF0ZSx0ZXh0LHRleHQsdGV4dCx0ZXh0LHRleHQsYm9vbGVhbix0ZXh0LHRleHQpIEZST00gUFVCTElDLCBhbm9uLCBhdXRoZW50aWNhdGVkOwpHUkFOVCBFWEVDVVRFIE9OIEZVTkNUSU9OIHB1YmxpYy5tZWRrb25faW5nZXN0KHV1aWQsdGV4dCxiaWdpbnQsdGV4dCxiaWdpbnQsZGF0ZSx0ZXh0LHRleHQsdGV4dCx0ZXh0LHRleHQsYm9vbGVhbix0ZXh0LHRleHQpIFRPIHNlcnZpY2Vfcm9sZTs=
+ALTER TABLE public.talvo_transactions
+  ADD COLUMN IF NOT EXISTS source text,
+  ADD COLUMN IF NOT EXISTS order_no bigint,
+  ADD COLUMN IF NOT EXISTS event_kind text,
+  ADD COLUMN IF NOT EXISTS amount_cents bigint,
+  ADD COLUMN IF NOT EXISTS payload_hash text,
+  ADD COLUMN IF NOT EXISTS payment_method text,
+  ADD COLUMN IF NOT EXISTS settled_at timestamptz,
+  ADD COLUMN IF NOT EXISTS balance_applied boolean NOT NULL DEFAULT false,
+  ADD COLUMN IF NOT EXISTS integration_issue text;
+CREATE INDEX IF NOT EXISTS idx_talvo_tx_ws_order ON public.talvo_transactions(workspace_id, source, order_no);
+
+CREATE TABLE public.talvo_integration_events (
+  id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+  workspace_id uuid NOT NULL REFERENCES public.talvo_workspaces(id) ON DELETE CASCADE,
+  source text NOT NULL DEFAULT 'medkon',
+  external_id text NOT NULL,
+  order_no bigint,
+  event_kind text,
+  amount_cents bigint,
+  result text NOT NULL CHECK (result IN ('created','duplicate','conflict','rejected')),
+  detail text,
+  transaction_id uuid,
+  created_at timestamptz NOT NULL DEFAULT now()
+);
+CREATE INDEX idx_talvo_int_events_ws ON public.talvo_integration_events(workspace_id, created_at DESC);
+GRANT SELECT ON public.talvo_integration_events TO authenticated;
+GRANT ALL ON public.talvo_integration_events TO service_role;
+ALTER TABLE public.talvo_integration_events ENABLE ROW LEVEL SECURITY;
+CREATE POLICY talvo_integration_events_read ON public.talvo_integration_events
+  FOR SELECT TO authenticated USING (workspace_id = public.talvo_current_workspace_id());
+
+CREATE OR REPLACE FUNCTION public.medkon_ingest(
+  p_workspace uuid, p_external_id text, p_order_no bigint, p_kind text, p_amount_cents bigint,
+  p_date date, p_description text, p_sublabel text, p_category text, p_account_label text,
+  p_status text, p_settled boolean, p_payment_method text, p_hash text
+) RETURNS jsonb LANGUAGE plpgsql SECURITY DEFINER SET search_path = public AS $$
+DECLARE
+  v_existing record; v_sale record; v_acc uuid; v_acc_count int; v_issue text;
+  v_refunded bigint; v_apply boolean; v_id uuid; v_amount numeric(14,2);
+BEGIN
+  PERFORM pg_advisory_xact_lock(hashtext(p_workspace::text || ':' || p_external_id));
+
+  SELECT id, payload_hash INTO v_existing FROM talvo_transactions
+   WHERE workspace_id = p_workspace AND external_id = p_external_id;
+  IF FOUND THEN
+    IF v_existing.payload_hash IS NOT DISTINCT FROM p_hash THEN
+      INSERT INTO talvo_integration_events(workspace_id, external_id, order_no, event_kind, amount_cents, result, transaction_id)
+      VALUES (p_workspace, p_external_id, p_order_no, p_kind, p_amount_cents, 'duplicate', v_existing.id);
+      RETURN jsonb_build_object('result','duplicate','transactionId',v_existing.id);
+    END IF;
+    INSERT INTO talvo_integration_events(workspace_id, external_id, order_no, event_kind, amount_cents, result, detail, transaction_id)
+    VALUES (p_workspace, p_external_id, p_order_no, p_kind, p_amount_cents, 'conflict', 'Dados diferentes do lançamento original', v_existing.id);
+    INSERT INTO talvo_activity_log(workspace_id, actor_name, actor_initials, message, target_route)
+    VALUES (p_workspace, 'MEDKON', 'MK', 'Conflito de integração no pedido #' || p_order_no || ' — lançamento original mantido', '/integration');
+    RETURN jsonb_build_object('result','conflict','transactionId',v_existing.id);
+  END IF;
+
+  SELECT count(*), min(id::text)::uuid INTO v_acc_count, v_acc FROM talvo_accounts
+   WHERE workspace_id = p_workspace AND lower(btrim(name)) = lower(btrim(p_account_label));
+  IF v_acc_count = 0 THEN v_acc := NULL; v_issue := 'account_not_found';
+  ELSIF v_acc_count > 1 THEN v_acc := NULL; v_issue := 'account_ambiguous';
+  END IF;
+
+  v_apply := p_settled AND p_status = 'posted' AND v_acc IS NOT NULL;
+
+  IF p_kind = 'refund' THEN
+    SELECT id, amount_cents, balance_applied, account_id INTO v_sale FROM talvo_transactions
+     WHERE workspace_id = p_workspace AND source = 'medkon' AND order_no = p_order_no AND event_kind = 'sale'
+     LIMIT 1;
+    IF NOT FOUND THEN
+      INSERT INTO talvo_integration_events(workspace_id, external_id, order_no, event_kind, amount_cents, result, detail)
+      VALUES (p_workspace, p_external_id, p_order_no, p_kind, p_amount_cents, 'rejected', 'sale_not_found');
+      RETURN jsonb_build_object('result','rejected','reason','sale_not_found');
+    END IF;
+    SELECT coalesce(sum(-amount_cents),0) INTO v_refunded FROM talvo_transactions
+     WHERE workspace_id = p_workspace AND source = 'medkon' AND order_no = p_order_no AND event_kind = 'refund';
+    IF v_refunded + (-p_amount_cents) > v_sale.amount_cents THEN
+      INSERT INTO talvo_integration_events(workspace_id, external_id, order_no, event_kind, amount_cents, result, detail)
+      VALUES (p_workspace, p_external_id, p_order_no, p_kind, p_amount_cents, 'rejected', 'refund_exceeds_sale');
+      RETURN jsonb_build_object('result','rejected','reason','refund_exceeds_sale');
+    END IF;
+    -- Cash only leaves when the sale's money actually entered; otherwise it cancels a receivable.
+    v_apply := v_apply AND v_sale.balance_applied;
+  END IF;
+
+  v_amount := p_amount_cents::numeric / 100;
+  INSERT INTO talvo_transactions(workspace_id, external_id, source, order_no, event_kind, amount_cents, payload_hash,
+    payment_method, amount, tx_date, description, sublabel, category, account_label, account_id, status,
+    receipt_status, settled_at, balance_applied, integration_issue)
+  VALUES (p_workspace, p_external_id, 'medkon', p_order_no, p_kind, p_amount_cents, p_hash,
+    p_payment_method, v_amount, p_date, p_description, p_sublabel, p_category, p_account_label, v_acc, p_status,
+    'not_required', CASE WHEN p_settled THEN now() END, v_apply, v_issue)
+  RETURNING id INTO v_id;
+
+  IF v_apply THEN
+    UPDATE talvo_accounts SET balance = balance + v_amount WHERE id = v_acc AND workspace_id = p_workspace;
+  END IF;
+
+  INSERT INTO talvo_activity_log(workspace_id, actor_name, actor_initials, message, target_route)
+  VALUES (p_workspace, 'MEDKON', 'MK',
+    CASE WHEN p_kind = 'refund' THEN 'Estorno' ELSE 'Venda' END || ' do pedido #' || p_order_no || ' sincronizado do MEDKON'
+    || CASE WHEN v_issue IS NOT NULL THEN ' (sem conta definida)' ELSE '' END, '/integration');
+  INSERT INTO talvo_integration_events(workspace_id, external_id, order_no, event_kind, amount_cents, result, detail, transaction_id)
+  VALUES (p_workspace, p_external_id, p_order_no, p_kind, p_amount_cents, 'created', v_issue, v_id);
+
+  RETURN jsonb_build_object('result','created','transactionId',v_id,'balanceApplied',v_apply,'issue',v_issue);
+END $$;
+REVOKE ALL ON FUNCTION public.medkon_ingest(uuid,text,bigint,text,bigint,date,text,text,text,text,text,boolean,text,text) FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.medkon_ingest(uuid,text,bigint,text,bigint,date,text,text,text,text,text,boolean,text,text) TO service_role;

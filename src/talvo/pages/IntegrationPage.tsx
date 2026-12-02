@@ -1,1 +1,131 @@
-aW1wb3J0IFJlYWN0LCB7IHVzZUVmZmVjdCwgdXNlTWVtbywgdXNlU3RhdGUgfSBmcm9tICJyZWFjdCI7CmltcG9ydCB7IERvd25sb2FkIH0gZnJvbSAibHVjaWRlLXJlYWN0IjsKaW1wb3J0IHsgaW52b2tlVGFsdm9FZGdlIH0gZnJvbSAiLi4vc2VydmljZXMvc3VwYWJhc2VDbGllbnQiOwppbXBvcnQgeyBQYWdlU3RhZ2UsIFNwbGl0SGVhZGluZyB9IGZyb20gIi4uL2NvbXBvbmVudHMvdWkvUHJpbWl0aXZlcyI7CgppbnRlcmZhY2UgVHggeyBpZDogc3RyaW5nOyBleHRlcm5hbF9pZDogc3RyaW5nOyBvcmRlcl9ubzogbnVtYmVyOyBldmVudF9raW5kOiBzdHJpbmc7IGFtb3VudF9jZW50czogbnVtYmVyOyB0eF9kYXRlOiBzdHJpbmc7IHNldHRsZWRfYXQ6IHN0cmluZyB8IG51bGw7IGFjY291bnRfbGFiZWw6IHN0cmluZzsgYWNjb3VudF9pZDogc3RyaW5nIHwgbnVsbDsgc3RhdHVzOiBzdHJpbmc7IHBheW1lbnRfbWV0aG9kOiBzdHJpbmcgfCBudWxsOyBiYWxhbmNlX2FwcGxpZWQ6IGJvb2xlYW47IGludGVncmF0aW9uX2lzc3VlOiBzdHJpbmcgfCBudWxsOyBjcmVhdGVkX2F0OiBzdHJpbmcgfQppbnRlcmZhY2UgRXYgeyBpZDogc3RyaW5nOyBleHRlcm5hbF9pZDogc3RyaW5nOyBvcmRlcl9ubzogbnVtYmVyIHwgbnVsbDsgZXZlbnRfa2luZDogc3RyaW5nIHwgbnVsbDsgYW1vdW50X2NlbnRzOiBudW1iZXIgfCBudWxsOyByZXN1bHQ6IHN0cmluZzsgZGV0YWlsOiBzdHJpbmcgfCBudWxsOyB0cmFuc2FjdGlvbl9pZDogc3RyaW5nIHwgbnVsbDsgY3JlYXRlZF9hdDogc3RyaW5nIH0KCmNvbnN0IGNlbnRzVG9EZWNpbWFsU3RyaW5nID0gKGM6IG51bWJlcikgPT4gewogIGNvbnN0IGQgPSBTdHJpbmcoTWF0aC5hYnMoYykpLnBhZFN0YXJ0KDMsICIwIik7CiAgcmV0dXJuIGAke2MgPCAwID8gIi0iIDogIiJ9JHtkLnNsaWNlKDAsIC0yKX0uJHtkLnNsaWNlKC0yKX1gOwp9Owpjb25zdCBicmwgPSAoYzogbnVtYmVyKSA9PiBgUiQgJHtjZW50c1RvRGVjaW1hbFN0cmluZyhjKS5yZXBsYWNlKCIuIiwgIiwiKX1gOwpjb25zdCBJU1NVRTogUmVjb3JkPHN0cmluZywgc3RyaW5nPiA9IHsgYWNjb3VudF9ub3RfZm91bmQ6ICJTZW0gY29udGEgZGVmaW5pZGEiLCBhY2NvdW50X2FtYmlndW91czogIkNvbnRhIGFtYsOtZ3VhIiwgc2FsZV9ub3RfZm91bmQ6ICJWZW5kYSBuw6NvIGVuY29udHJhZGEiLCByZWZ1bmRfZXhjZWVkc19zYWxlOiAiRXN0b3JubyBhY2ltYSBkYSB2ZW5kYSIgfTsKY29uc3QgUkVTVUxUOiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+ID0geyBjcmVhdGVkOiAiUmVnaXN0cmFkbyIsIGR1cGxpY2F0ZTogIlJlZW52aW8gZXF1aXZhbGVudGUiLCBjb25mbGljdDogIkNvbmZsaXRvIiwgcmVqZWN0ZWQ6ICJSZWplaXRhZG8iIH07CgpleHBvcnQgY29uc3QgSW50ZWdyYXRpb25QYWdlOiBSZWFjdC5GQyA9ICgpID0+IHsKICBjb25zdCBbdHgsIHNldFR4XSA9IHVzZVN0YXRlPFR4W10+KFtdKTsKICBjb25zdCBbZXYsIHNldEV2XSA9IHVzZVN0YXRlPEV2W10+KFtdKTsKICBjb25zdCBbZXJyb3IsIHNldEVycm9yXSA9IHVzZVN0YXRlPHN0cmluZyB8IG51bGw+KG51bGwpOwogIGNvbnN0IFtraW5kLCBzZXRLaW5kXSA9IHVzZVN0YXRlKCJhbGwiKTsKICBjb25zdCBbc3RhdGUsIHNldFN0YXRlXSA9IHVzZVN0YXRlKCJhbGwiKTsKICBjb25zdCBbZnJvbSwgc2V0RnJvbV0gPSB1c2VTdGF0ZSgiIik7CiAgY29uc3QgW3RvLCBzZXRUb10gPSB1c2VTdGF0ZSgiIik7CgogIHVzZUVmZmVjdCgoKSA9PiB7CiAgICBpbnZva2VUYWx2b0VkZ2U8eyB0cmFuc2FjdGlvbnM6IFR4W107IGV2ZW50czogRXZbXSB9PigidGFsdm8tYXBpIiwgeyBhY3Rpb246ICJtZWRrb25fbW9uaXRvciIgfSkudGhlbigocikgPT4gewogICAgICBpZiAoci5lcnJvciB8fCAhci5kYXRhKSBzZXRFcnJvcihyLmVycm9yID8/ICJFcnJvIGFvIGNhcnJlZ2FyLiIpOwogICAgICBlbHNlIHsgc2V0VHgoci5kYXRhLnRyYW5zYWN0aW9ucyk7IHNldEV2KHIuZGF0YS5ldmVudHMpOyB9CiAgICB9KTsKICB9LCBbXSk7CgogIGNvbnN0IGsgPSB1c2VNZW1vKCgpID0+IHsKICAgIGNvbnN0IHNhbGVzID0gdHguZmlsdGVyKCh0KSA9PiB0LmV2ZW50X2tpbmQgPT09ICJzYWxlIik7CiAgICBjb25zdCByZWZ1bmRzID0gdHguZmlsdGVyKCh0KSA9PiB0LmV2ZW50X2tpbmQgPT09ICJyZWZ1bmQiKTsKICAgIGNvbnN0IHN1bSA9IChhOiBUeFtdKSA9PiBhLnJlZHVjZSgocywgdCkgPT4gcyArIE51bWJlcih0LmFtb3VudF9jZW50cyksIDApOwogICAgcmV0dXJuIHsKICAgICAgZ3Jvc3M6IHN1bShzYWxlcyksIHJlZnVuZHM6IHN1bShyZWZ1bmRzKSwgbmV0OiBzdW0oc2FsZXMpICsgc3VtKHJlZnVuZHMpLAogICAgICByZWNlaXZlZDogc3VtKHR4LmZpbHRlcigodCkgPT4gdC5iYWxhbmNlX2FwcGxpZWQpKSwKICAgICAgdG9SZWNvbmNpbGU6IHN1bSh0eC5maWx0ZXIoKHQpID0+ICF0LmJhbGFuY2VfYXBwbGllZCkpLAogICAgICBwZW5kaW5nOiB0eC5maWx0ZXIoKHQpID0+IHQuc3RhdHVzID09PSAicGVuZGluZyIpLmxlbmd0aCwKICAgICAgbm9BY2NvdW50OiB0eC5maWx0ZXIoKHQpID0+IHQuaW50ZWdyYXRpb25faXNzdWUpLmxlbmd0aCwKICAgICAgZHVwOiBldi5maWx0ZXIoKGUpID0+IGUucmVzdWx0ID09PSAiZHVwbGljYXRlIikubGVuZ3RoLAogICAgICBjb25mbGljdHM6IGV2LmZpbHRlcigoZSkgPT4gZS5yZXN1bHQgPT09ICJjb25mbGljdCIgfHwgZS5yZXN1bHQgPT09ICJyZWplY3RlZCIpLmxlbmd0aCwKICAgICAgbGFzdDogZXZbMF0/LmNyZWF0ZWRfYXQsCiAgICB9OwogIH0sIFt0eCwgZXZdKTsKCiAgY29uc3Qgcm93cyA9IHR4LmZpbHRlcigodCkgPT4KICAgIChraW5kID09PSAiYWxsIiB8fCB0LmV2ZW50X2tpbmQgPT09IGtpbmQpICYmCiAgICAoc3RhdGUgPT09ICJhbGwiIHx8IChzdGF0ZSA9PT0gInJlY2VpdmVkIiA/IHQuYmFsYW5jZV9hcHBsaWVkIDogc3RhdGUgPT09ICJvcGVuIiA/ICF0LmJhbGFuY2VfYXBwbGllZCA6ICEhdC5pbnRlZ3JhdGlvbl9pc3N1ZSkpICYmCiAgICAoIWZyb20gfHwgdC50eF9kYXRlID49IGZyb20pICYmICghdG8gfHwgdC50eF9kYXRlIDw9IHRvKSk7CgogIGNvbnN0IGV4cG9ydENzdiA9ICgpID0+IHsKICAgIGNvbnN0IGhlYWQgPSBbInBlZGlkbyIsICJpZF9leHRlcm5vIiwgInRpcG8iLCAidmFsb3IiLCAiZGF0YV9jb21lcmNpYWwiLCAiZGF0YV9yZWNlYmltZW50byIsICJjb250YSIsICJzdGF0dXMiLCAidHJhbnNhY2FvIiwgInJlc3VsdGFkbyJdOwogICAgY29uc3QgbGluZXMgPSByb3dzLm1hcCgodCkgPT4gW3Qub3JkZXJfbm8sIHQuZXh0ZXJuYWxfaWQsIHQuZXZlbnRfa2luZCwgY2VudHNUb0RlY2ltYWxTdHJpbmcodC5hbW91bnRfY2VudHMpLCB0LnR4X2RhdGUsIHQuc2V0dGxlZF9hdD8uc2xpY2UoMCwgMTApID8/ICIiLCB0LmFjY291bnRfaWQgPyB0LmFjY291bnRfbGFiZWwgOiAiIiwgdC5zdGF0dXMsIHQuaWQsIHQuYmFsYW5jZV9hcHBsaWVkID8gInJlY2ViaWRvIiA6IChJU1NVRVt0LmludGVncmF0aW9uX2lzc3VlID8/ICIiXSA/PyAiYSBjb25jaWxpYXIiKV0ubWFwKCh2KSA9PiBgIiR7U3RyaW5nKHYpLnJlcGxhY2UoLyIvZywgJyIiJyl9ImApLmpvaW4oIjsiKSk7CiAgICBjb25zdCBibG9iID0gbmV3IEJsb2IoW1toZWFkLmpvaW4oIjsiKSwgLi4ubGluZXNdLmpvaW4oIlxuIildLCB7IHR5cGU6ICJ0ZXh0L2NzdjtjaGFyc2V0PXV0Zi04IiB9KTsKICAgIGNvbnN0IGEgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCJhIik7IGEuaHJlZiA9IFVSTC5jcmVhdGVPYmplY3RVUkwoYmxvYik7IGEuZG93bmxvYWQgPSAiY29uY2lsaWFjYW8tbWVka29uLmNzdiI7IGEuY2xpY2soKTsKICB9OwoKICBjb25zdCBjYXJkID0gInJvdW5kZWQtWzIycHhdIGJnLVt2YXIoLS1zdXJmYWNlKV0gYm9yZGVyIGJvcmRlci1bdmFyKC0tbGluZSldIHAtNSI7CiAgY29uc3Qga3BpczogQXJyYXk8W3N0cmluZywgc3RyaW5nXT4gPSBbCiAgICBbIkZhdHVyYW1lbnRvIGJydXRvIiwgYnJsKGsuZ3Jvc3MpXSwgWyJFc3Rvcm5vcyIsIGJybChrLnJlZnVuZHMpXSwgWyJSZWNlaXRhIGzDrXF1aWRhIiwgYnJsKGsubmV0KV0sCiAgICBbIlJlY2ViaWRvIChubyBjYWl4YSkiLCBicmwoay5yZWNlaXZlZCldLCBbIkEgY29uY2lsaWFyIC8gYSByZWNlYmVyIiwgYnJsKGsudG9SZWNvbmNpbGUpXSwKICAgIFsiUGVuZGVudGVzIiwgU3RyaW5nKGsucGVuZGluZyldLCBbIlNlbSBjb250YSBkZWZpbmlkYSIsIFN0cmluZyhrLm5vQWNjb3VudCldLAogICAgWyJSZWVudmlvcyBlcXVpdmFsZW50ZXMiLCBTdHJpbmcoay5kdXApXSwgWyJDb25mbGl0b3MgZSByZWplacOnw7VlcyIsIFN0cmluZyhrLmNvbmZsaWN0cyldLAogICAgWyLDmmx0aW1hIHNpbmNyb25pemHDp8OjbyIsIGsubGFzdCA/IG5ldyBEYXRlKGsubGFzdCkudG9Mb2NhbGVTdHJpbmcoInB0LUJSIikgOiAi4oCUIl0sCiAgXTsKICBjb25zdCBzZWwgPSAiaC05IHJvdW5kZWQteGwgYm9yZGVyIGJvcmRlci1bdmFyKC0tbGluZSldIGJnLVt2YXIoLS1zdXJmYWNlKV0gcHgtMyB0ZXh0LVsxM3B4XSB0ZXh0LVt2YXIoLS10ZXh0KV0iOwoKICByZXR1cm4gKAogICAgPFBhZ2VTdGFnZSByb3V0ZUtleT0iaW50ZWdyYXRpb24iPgogICAgICA8ZGl2PgogICAgICAgIDxTcGxpdEhlYWRpbmcgdGV4dD0iSW50ZWdyYcOnw6NvIE1FREtPTiIgLz4KICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtWzEzcHhdIHRleHQtW3ZhcigtLW11dGVkKV0gbXQtMSI+VmVuZGFzIGUgZXN0b3Jub3MgcmVjZWJpZG9zIGRvIE1FREtPTi4gU8OzIGVudHJhIG5vIGNhaXhhIG8gcXVlIHRlbSByZWNlYmltZW50byBjb25maXJtYWRvLjwvcD4KICAgICAgPC9kaXY+CiAgICAgIHtlcnJvciA/IDxkaXYgY2xhc3NOYW1lPXtjYXJkfT48cCBjbGFzc05hbWU9InRleHQtWzEzcHhdIHRleHQtW3ZhcigtLW11dGVkKV0iPntlcnJvcn08L3A+PC9kaXY+IDogbnVsbH0KICAgICAgPGRpdiBjbGFzc05hbWU9ImdyaWQgZ3JpZC1jb2xzLTIgbWQ6Z3JpZC1jb2xzLTUgZ2FwLTMiPgogICAgICAgIHtrcGlzLm1hcCgoW2wsIHZdKSA9PiAoCiAgICAgICAgICA8ZGl2IGtleT17bH0gZGF0YS1hbmltPSJjYXJkIiBjbGFzc05hbWU9e2NhcmR9PgogICAgICAgICAgICA8cCBjbGFzc05hbWU9InRleHQtWzExcHhdIHVwcGVyY2FzZSB0cmFja2luZy13aWRlIHRleHQtW3ZhcigtLW11dGVkKV0iPntsfTwvcD4KICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJ0ZXh0LVsxN3B4XSBmb250LWJvbGQgdGV4dC1bdmFyKC0tdGV4dCldIG10LTEgdHJ1bmNhdGUiPnt2fTwvcD4KICAgICAgICAgIDwvZGl2PgogICAgICAgICkpfQogICAgICA8L2Rpdj4KICAgICAgPGRpdiBkYXRhLWFuaW09ImNhcmQiIGNsYXNzTmFtZT17YCR7Y2FyZH0gc3BhY2UteS0zYH0+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9ImZsZXggZmxleC13cmFwIGdhcC0yIGl0ZW1zLWNlbnRlciI+CiAgICAgICAgICA8c2VsZWN0IGFyaWEtbGFiZWw9IlRpcG8gZGUgZXZlbnRvIiBjbGFzc05hbWU9e3NlbH0gdmFsdWU9e2tpbmR9IG9uQ2hhbmdlPXsoZSkgPT4gc2V0S2luZChlLnRhcmdldC52YWx1ZSl9PgogICAgICAgICAgICA8b3B0aW9uIHZhbHVlPSJhbGwiPlRvZG9zIG9zIHRpcG9zPC9vcHRpb24+PG9wdGlvbiB2YWx1ZT0ic2FsZSI+VmVuZGFzPC9vcHRpb24+PG9wdGlvbiB2YWx1ZT0icmVmdW5kIj5Fc3Rvcm5vczwvb3B0aW9uPgogICAgICAgICAgPC9zZWxlY3Q+CiAgICAgICAgICA8c2VsZWN0IGFyaWEtbGFiZWw9IlNpdHVhw6fDo28iIGNsYXNzTmFtZT17c2VsfSB2YWx1ZT17c3RhdGV9IG9uQ2hhbmdlPXsoZSkgPT4gc2V0U3RhdGUoZS50YXJnZXQudmFsdWUpfT4KICAgICAgICAgICAgPG9wdGlvbiB2YWx1ZT0iYWxsIj5Ub2RhcyBhcyBzaXR1YcOnw7Vlczwvb3B0aW9uPjxvcHRpb24gdmFsdWU9InJlY2VpdmVkIj5SZWNlYmlkbzwvb3B0aW9uPjxvcHRpb24gdmFsdWU9Im9wZW4iPkEgY29uY2lsaWFyPC9vcHRpb24+PG9wdGlvbiB2YWx1ZT0iaXNzdWUiPlNlbSBjb250YTwvb3B0aW9uPgogICAgICAgICAgPC9zZWxlY3Q+CiAgICAgICAgICA8aW5wdXQgYXJpYS1sYWJlbD0iRGUiIHR5cGU9ImRhdGUiIGNsYXNzTmFtZT17c2VsfSB2YWx1ZT17ZnJvbX0gb25DaGFuZ2U9eyhlKSA9PiBzZXRGcm9tKGUudGFyZ2V0LnZhbHVlKX0gLz4KICAgICAgICAgIDxpbnB1dCBhcmlhLWxhYmVsPSJBdMOpIiB0eXBlPSJkYXRlIiBjbGFzc05hbWU9e3NlbH0gdmFsdWU9e3RvfSBvbkNoYW5nZT17KGUpID0+IHNldFRvKGUudGFyZ2V0LnZhbHVlKX0gLz4KICAgICAgICAgIDxidXR0b24gb25DbGljaz17ZXhwb3J0Q3N2fSBjbGFzc05hbWU9Im1sLWF1dG8gaC05IHB4LTMgcm91bmRlZC14bCBiZy1bdmFyKC0tdGV4dCldIHRleHQtW3ZhcigtLXN1cmZhY2UpXSB0ZXh0LVsxM3B4XSBmb250LXNlbWlib2xkIGlubGluZS1mbGV4IGl0ZW1zLWNlbnRlciBnYXAtMiI+PERvd25sb2FkIGNsYXNzTmFtZT0idy00IGgtNCIgLz5FeHBvcnRhciBjb25jaWxpYcOnw6NvPC9idXR0b24+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzc05hbWU9Im92ZXJmbG93LXgtYXV0byI+CiAgICAgICAgICA8dGFibGUgY2xhc3NOYW1lPSJ3LWZ1bGwgdGV4dC1bMTNweF0iPgogICAgICAgICAgICA8dGhlYWQgY2xhc3NOYW1lPSJ0ZXh0LWxlZnQgdGV4dC1bdmFyKC0tbXV0ZWQpXSI+PHRyPgogICAgICAgICAgICAgIHtbIlBlZGlkbyIsICJJRCBleHRlcm5vIiwgIlRpcG8iLCAiVmFsb3IiLCAiRGF0YSBjb21lcmNpYWwiLCAiUmVjZWJpbWVudG8iLCAiQ29udGEiLCAiU3RhdHVzIiwgIlJlc3VsdGFkbyJdLm1hcCgoaCkgPT4gPHRoIGtleT17aH0gY2xhc3NOYW1lPSJweS0yIHByLTMgZm9udC1tZWRpdW0iPntofTwvdGg+KX0KICAgICAgICAgICAgPC90cj48L3RoZWFkPgogICAgICAgICAgICA8dGJvZHk+CiAgICAgICAgICAgICAge3Jvd3MubGVuZ3RoID09PSAwID8gPHRyPjx0ZCBjb2xTcGFuPXs5fSBjbGFzc05hbWU9InB5LTYgdGV4dC1jZW50ZXIgdGV4dC1bdmFyKC0tbXV0ZWQpXSI+TmVuaHVtIGxhbsOnYW1lbnRvIGRvIE1FREtPTiBhaW5kYS48L3RkPjwvdHI+IDogcm93cy5tYXAoKHQpID0+ICgKICAgICAgICAgICAgICAgIDx0ciBrZXk9e3QuaWR9IGNsYXNzTmFtZT0iYm9yZGVyLXQgYm9yZGVyLVt2YXIoLS1saW5lKV0gdGV4dC1bdmFyKC0tdGV4dCldIj4KICAgICAgICAgICAgICAgICAgPHRkIGNsYXNzTmFtZT0icHktMiBwci0zIj4je3Qub3JkZXJfbm99PC90ZD4KICAgICAgICAgICAgICAgICAgPHRkIGNsYXNzTmFtZT0icHktMiBwci0zIGZvbnQtbW9ubyB0ZXh0LVsxMnB4XSI+e3QuZXh0ZXJuYWxfaWR9PC90ZD4KICAgICAgICAgICAgICAgICAgPHRkIGNsYXNzTmFtZT0icHktMiBwci0zIj57dC5ldmVudF9raW5kID09PSAicmVmdW5kIiA/ICJFc3Rvcm5vIiA6ICJWZW5kYSJ9PC90ZD4KICAgICAgICAgICAgICAgICAgPHRkIGNsYXNzTmFtZT0icHktMiBwci0zIj57YnJsKHQuYW1vdW50X2NlbnRzKX08L3RkPgogICAgICAgICAgICAgICAgICA8dGQgY2xhc3NOYW1lPSJweS0yIHByLTMiPnt0LnR4X2RhdGV9PC90ZD4KICAgICAgICAgICAgICAgICAgPHRkIGNsYXNzTmFtZT0icHktMiBwci0zIj57dC5zZXR0bGVkX2F0ID8gbmV3IERhdGUodC5zZXR0bGVkX2F0KS50b0xvY2FsZURhdGVTdHJpbmcoInB0LUJSIikgOiAi4oCUIn08L3RkPgogICAgICAgICAgICAgICAgICA8dGQgY2xhc3NOYW1lPSJweS0yIHByLTMiPnt0LmFjY291bnRfaWQgPyB0LmFjY291bnRfbGFiZWwgOiA8c3BhbiBjbGFzc05hbWU9InRleHQtW3ZhcigtLW11dGVkKV0iPnt0LmFjY291bnRfbGFiZWx9IChuw6NvIHZpbmN1bGFkYSk8L3NwYW4+fTwvdGQ+CiAgICAgICAgICAgICAgICAgIDx0ZCBjbGFzc05hbWU9InB5LTIgcHItMyI+e3Quc3RhdHVzID09PSAicGVuZGluZyIgPyAiUGVuZGVudGUiIDogIkxhbsOnYWRvIn08L3RkPgogICAgICAgICAgICAgICAgICA8dGQgY2xhc3NOYW1lPSJweS0yIHByLTMiPnt0LmJhbGFuY2VfYXBwbGllZCA/ICJObyBjYWl4YSIgOiAoSVNTVUVbdC5pbnRlZ3JhdGlvbl9pc3N1ZSA/PyAiIl0gPz8gIkEgY29uY2lsaWFyIil9PC90ZD4KICAgICAgICAgICAgICAgIDwvdHI+KSl9CiAgICAgICAgICAgIDwvdGJvZHk+CiAgICAgICAgICA8L3RhYmxlPgogICAgICAgIDwvZGl2PgogICAgICA8L2Rpdj4KICAgICAgPGRpdiBkYXRhLWFuaW09ImNhcmQiIGNsYXNzTmFtZT17Y2FyZH0+CiAgICAgICAgPGgyIGNsYXNzTmFtZT0idGV4dC1bMTVweF0gZm9udC1ib2xkIHRleHQtW3ZhcigtLXRleHQpXSBtYi0yIj5PY29ycsOqbmNpYXMgcmVjZW50ZXM8L2gyPgogICAgICAgIDx1bCBjbGFzc05hbWU9InNwYWNlLXktMSB0ZXh0LVsxM3B4XSI+CiAgICAgICAgICB7ZXYuZmlsdGVyKChlKSA9PiBlLnJlc3VsdCAhPT0gImNyZWF0ZWQiKS5zbGljZSgwLCAzMCkubWFwKChlKSA9PiAoCiAgICAgICAgICAgIDxsaSBrZXk9e2UuaWR9IGNsYXNzTmFtZT0idGV4dC1bdmFyKC0tdGV4dCldIj48c3Ryb25nPntSRVNVTFRbZS5yZXN1bHRdfTwvc3Ryb25nPiDCtyBwZWRpZG8gI3tlLm9yZGVyX25vfSDCtyB7ZS5leHRlcm5hbF9pZH17ZS5kZXRhaWwgPyBgIMK3ICR7SVNTVUVbZS5kZXRhaWxdID8/IGUuZGV0YWlsfWAgOiAiIn0gwrcge25ldyBEYXRlKGUuY3JlYXRlZF9hdCkudG9Mb2NhbGVTdHJpbmcoInB0LUJSIil9PC9saT4KICAgICAgICAgICkpfQogICAgICAgICAge2V2LmV2ZXJ5KChlKSA9PiBlLnJlc3VsdCA9PT0gImNyZWF0ZWQiKSA/IDxsaSBjbGFzc05hbWU9InRleHQtW3ZhcigtLW11dGVkKV0iPk5lbmh1bWEgb2NvcnLDqm5jaWEuPC9saT4gOiBudWxsfQogICAgICAgIDwvdWw+CiAgICAgIDwvZGl2PgogICAgPC9QYWdlU3RhZ2U+CiAgKTsKfTsK
+import React, { useEffect, useMemo, useState } from "react";
+import { Download } from "lucide-react";
+import { invokeTalvoEdge } from "../services/supabaseClient";
+import { PageStage, SplitHeading } from "../components/ui/Primitives";
+
+interface Tx { id: string; external_id: string; order_no: number; event_kind: string; amount_cents: number; tx_date: string; settled_at: string | null; account_label: string; account_id: string | null; status: string; payment_method: string | null; balance_applied: boolean; integration_issue: string | null; created_at: string }
+interface Ev { id: string; external_id: string; order_no: number | null; event_kind: string | null; amount_cents: number | null; result: string; detail: string | null; transaction_id: string | null; created_at: string }
+
+const centsToDecimalString = (c: number) => {
+  const d = String(Math.abs(c)).padStart(3, "0");
+  return `${c < 0 ? "-" : ""}${d.slice(0, -2)}.${d.slice(-2)}`;
+};
+const brl = (c: number) => `R$ ${centsToDecimalString(c).replace(".", ",")}`;
+const ISSUE: Record<string, string> = { account_not_found: "Sem conta definida", account_ambiguous: "Conta ambígua", sale_not_found: "Venda não encontrada", refund_exceeds_sale: "Estorno acima da venda" };
+const RESULT: Record<string, string> = { created: "Registrado", duplicate: "Reenvio equivalente", conflict: "Conflito", rejected: "Rejeitado" };
+
+export const IntegrationPage: React.FC = () => {
+  const [tx, setTx] = useState<Tx[]>([]);
+  const [ev, setEv] = useState<Ev[]>([]);
+  const [error, setError] = useState<string | null>(null);
+  const [kind, setKind] = useState("all");
+  const [state, setState] = useState("all");
+  const [from, setFrom] = useState("");
+  const [to, setTo] = useState("");
+
+  useEffect(() => {
+    invokeTalvoEdge<{ transactions: Tx[]; events: Ev[] }>("talvo-api", { action: "medkon_monitor" }).then((r) => {
+      if (r.error || !r.data) setError(r.error ?? "Erro ao carregar.");
+      else { setTx(r.data.transactions); setEv(r.data.events); }
+    });
+  }, []);
+
+  const k = useMemo(() => {
+    const sales = tx.filter((t) => t.event_kind === "sale");
+    const refunds = tx.filter((t) => t.event_kind === "refund");
+    const sum = (a: Tx[]) => a.reduce((s, t) => s + Number(t.amount_cents), 0);
+    return {
+      gross: sum(sales), refunds: sum(refunds), net: sum(sales) + sum(refunds),
+      received: sum(tx.filter((t) => t.balance_applied)),
+      toReconcile: sum(tx.filter((t) => !t.balance_applied)),
+      pending: tx.filter((t) => t.status === "pending").length,
+      noAccount: tx.filter((t) => t.integration_issue).length,
+      dup: ev.filter((e) => e.result === "duplicate").length,
+      conflicts: ev.filter((e) => e.result === "conflict" || e.result === "rejected").length,
+      last: ev[0]?.created_at,
+    };
+  }, [tx, ev]);
+
+  const rows = tx.filter((t) =>
+    (kind === "all" || t.event_kind === kind) &&
+    (state === "all" || (state === "received" ? t.balance_applied : state === "open" ? !t.balance_applied : !!t.integration_issue)) &&
+    (!from || t.tx_date >= from) && (!to || t.tx_date <= to));
+
+  const exportCsv = () => {
+    const head = ["pedido", "id_externo", "tipo", "valor", "data_comercial", "data_recebimento", "conta", "status", "transacao", "resultado"];
+    const lines = rows.map((t) => [t.order_no, t.external_id, t.event_kind, centsToDecimalString(t.amount_cents), t.tx_date, t.settled_at?.slice(0, 10) ?? "", t.account_id ? t.account_label : "", t.status, t.id, t.balance_applied ? "recebido" : (ISSUE[t.integration_issue ?? ""] ?? "a conciliar")].map((v) => `"${String(v).replace(/"/g, '""')}"`).join(";"));
+    const blob = new Blob([[head.join(";"), ...lines].join("\n")], { type: "text/csv;charset=utf-8" });
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "conciliacao-medkon.csv"; a.click();
+  };
+
+  const card = "rounded-[22px] bg-[var(--surface)] border border-[var(--line)] p-5";
+  const kpis: Array<[string, string]> = [
+    ["Faturamento bruto", brl(k.gross)], ["Estornos", brl(k.refunds)], ["Receita líquida", brl(k.net)],
+    ["Recebido (no caixa)", brl(k.received)], ["A conciliar / a receber", brl(k.toReconcile)],
+    ["Pendentes", String(k.pending)], ["Sem conta definida", String(k.noAccount)],
+    ["Reenvios equivalentes", String(k.dup)], ["Conflitos e rejeições", String(k.conflicts)],
+    ["Última sincronização", k.last ? new Date(k.last).toLocaleString("pt-BR") : "—"],
+  ];
+  const sel = "h-9 rounded-xl border border-[var(--line)] bg-[var(--surface)] px-3 text-[13px] text-[var(--text)]";
+
+  return (
+    <PageStage routeKey="integration">
+      <div>
+        <SplitHeading text="Integração MEDKON" />
+        <p className="text-[13px] text-[var(--muted)] mt-1">Vendas e estornos recebidos do MEDKON. Só entra no caixa o que tem recebimento confirmado.</p>
+      </div>
+      {error ? <div className={card}><p className="text-[13px] text-[var(--muted)]">{error}</p></div> : null}
+      <div className="grid grid-cols-2 md:grid-cols-5 gap-3">
+        {kpis.map(([l, v]) => (
+          <div key={l} data-anim="card" className={card}>
+            <p className="text-[11px] uppercase tracking-wide text-[var(--muted)]">{l}</p>
+            <p className="text-[17px] font-bold text-[var(--text)] mt-1 truncate">{v}</p>
+          </div>
+        ))}
+      </div>
+      <div data-anim="card" className={`${card} space-y-3`}>
+        <div className="flex flex-wrap gap-2 items-center">
+          <select aria-label="Tipo de evento" className={sel} value={kind} onChange={(e) => setKind(e.target.value)}>
+            <option value="all">Todos os tipos</option><option value="sale">Vendas</option><option value="refund">Estornos</option>
+          </select>
+          <select aria-label="Situação" className={sel} value={state} onChange={(e) => setState(e.target.value)}>
+            <option value="all">Todas as situações</option><option value="received">Recebido</option><option value="open">A conciliar</option><option value="issue">Sem conta</option>
+          </select>
+          <input aria-label="De" type="date" className={sel} value={from} onChange={(e) => setFrom(e.target.value)} />
+          <input aria-label="Até" type="date" className={sel} value={to} onChange={(e) => setTo(e.target.value)} />
+          <button onClick={exportCsv} className="ml-auto h-9 px-3 rounded-xl bg-[var(--text)] text-[var(--surface)] text-[13px] font-semibold inline-flex items-center gap-2"><Download className="w-4 h-4" />Exportar conciliação</button>
+        </div>
+        <div className="overflow-x-auto">
+          <table className="w-full text-[13px]">
+            <thead className="text-left text-[var(--muted)]"><tr>
+              {["Pedido", "ID externo", "Tipo", "Valor", "Data comercial", "Recebimento", "Conta", "Status", "Resultado"].map((h) => <th key={h} className="py-2 pr-3 font-medium">{h}</th>)}
+            </tr></thead>
+            <tbody>
+              {rows.length === 0 ? <tr><td colSpan={9} className="py-6 text-center text-[var(--muted)]">Nenhum lançamento do MEDKON ainda.</td></tr> : rows.map((t) => (
+                <tr key={t.id} className="border-t border-[var(--line)] text-[var(--text)]">
+                  <td className="py-2 pr-3">#{t.order_no}</td>
+                  <td className="py-2 pr-3 font-mono text-[12px]">{t.external_id}</td>
+                  <td className="py-2 pr-3">{t.event_kind === "refund" ? "Estorno" : "Venda"}</td>
+                  <td className="py-2 pr-3">{brl(t.amount_cents)}</td>
+                  <td className="py-2 pr-3">{t.tx_date}</td>
+                  <td className="py-2 pr-3">{t.settled_at ? new Date(t.settled_at).toLocaleDateString("pt-BR") : "—"}</td>
+                  <td className="py-2 pr-3">{t.account_id ? t.account_label : <span className="text-[var(--muted)]">{t.account_label} (não vinculada)</span>}</td>
+                  <td className="py-2 pr-3">{t.status === "pending" ? "Pendente" : "Lançado"}</td>
+                  <td className="py-2 pr-3">{t.balance_applied ? "No caixa" : (ISSUE[t.integration_issue ?? ""] ?? "A conciliar")}</td>
+                </tr>))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div data-anim="card" className={card}>
+        <h2 className="text-[15px] font-bold text-[var(--text)] mb-2">Ocorrências recentes</h2>
+        <ul className="space-y-1 text-[13px]">
+          {ev.filter((e) => e.result !== "created").slice(0, 30).map((e) => (
+            <li key={e.id} className="text-[var(--text)]"><strong>{RESULT[e.result]}</strong> · pedido #{e.order_no} · {e.external_id}{e.detail ? ` · ${ISSUE[e.detail] ?? e.detail}` : ""} · {new Date(e.created_at).toLocaleString("pt-BR")}</li>
+          ))}
+          {ev.every((e) => e.result === "created") ? <li className="text-[var(--muted)]">Nenhuma ocorrência.</li> : null}
+        </ul>
+      </div>
+    </PageStage>
+  );
+};

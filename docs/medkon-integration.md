@@ -1,1 +1,31 @@
-IyBJbnRlZ3Jhw6fDo28gTUVES09OIOKGkiBNRURLT04gRklOQU5DRSAoY29udHJhdG8gdjEuMSkKCiMjIEVuZHBvaW50CmBQT1NUIC9hcGkvcHVibGljL21lZGtvbi1zeW5jYCDigJQgYEF1dGhvcml6YXRpb246IEJlYXJlciA8TUVES09OX1NZTkNfU0VDUkVUPmAgKGNvbXBhcmHDp8OjbyBlbSB0ZW1wbyBjb25zdGFudGUpLgoKIyMgUGF5bG9hZApDYW1wb3MgdjEgKGluYWx0ZXJhZG9zKTogZXh0ZXJuYWxJZCAoYG1lZGtvbjpzYWxlOntvcmRlcl9pZH1gIHwgYG1lZGtvbjpyZWZ1bmQ6e29yZGVyX2lkfWApLCBvcmRlck5vLCBraW5kLCBhbW91bnRDZW50cyAobmVnYXRpdm8gbm8gZXN0b3JubyksIGRhdGUgKGRhdGEgcmVhbCBBQUFBLU1NLUREKSwgZGVzY3JpcHRpb24sIHN1YmxhYmVsLCBjYXRlZ29yeSwgYWNjb3VudExhYmVsLCBzdGF0dXMgKGBwb3N0ZWRgfGBwZW5kaW5nYCkuCk9wY2lvbmFpcyB2MS4xOiBgc2V0dGxlZGAgKGJvb2xlYW4sIHBhZHLDo28gKipmYWxzZSoqKSDigJQgcmVjZWJpbWVudG8gZWZldGl2YW1lbnRlIGNvbmZpcm1hZG8gKFBpeC9kaW5oZWlybyBjb25maXJtYWRvcywgY2FydMOjbyBsaXF1aWRhZG8pOyBgcGF5bWVudE1ldGhvZGAgKGBwaXh8Y2FzaHxjcmVkaXRfY2FyZHxkZWJpdF9jYXJkfG90aGVyYCkuCkVtaXNzb3IgdjEgcXVlIG7Do28gZW52aWEgYHNldHRsZWRgIGNvbnRpbnVhIGZ1bmNpb25hbmRvOiBvcyBsYW7Dp2FtZW50b3Mgc8OjbyBncmF2YWRvcywgbWFzICoqbsOjbyBhbHRlcmFtIHNhbGRvKiogYXTDqSBhIGhvbW9sb2dhw6fDo28uCgojIyBSZXNwb3N0YXMKfCBTaXR1YcOnw6NvIHwgSFRUUCB8IENvcnBvIHwKfC0tLXwtLS18LS0tfAp8IE5vdm8gbGFuw6dhbWVudG8gfCAyMDEgfCBge29rOnRydWUsIHRyYW5zYWN0aW9uSWQsIGJhbGFuY2VBcHBsaWVkLCBwZW5kaW5nQWNjb3VudH1gIHwKfCBSZWVudmlvIGVxdWl2YWxlbnRlIHwgMjAwIHwgYHtvazp0cnVlLCBkdXBsaWNhdGU6dHJ1ZSwgdHJhbnNhY3Rpb25JZH1gIHwKfCBNZXNtbyBleHRlcm5hbElkIGNvbSBkYWRvcyBkaWZlcmVudGVzIHwgNDA5IHwgYHtvazpmYWxzZSwgZXJyb3I6IkNvbmZsaWN0IiwgdHJhbnNhY3Rpb25JZH1gIChvcmlnaW5hbCBwcmVzZXJ2YWRvLCBvY29ycsOqbmNpYSByZWdpc3RyYWRhKSB8CnwgRXN0b3JubyBzZW0gdmVuZGEgLyBhY2ltYSBkYSB2ZW5kYSB8IDQyMiB8IGB7b2s6ZmFsc2UsIGVycm9yOiJzYWxlX25vdF9mb3VuZCJ8InJlZnVuZF9leGNlZWRzX3NhbGUifWAg4oCUIG1hbnRlciBuYSBmaWxhIGUgcmVlbnZpYXIgfAp8IFNlZ3JlZG8gaW52w6FsaWRvIHwgNDAxIHwg4oCUIHwKfCBQYXlsb2FkIGludsOhbGlkbyB8IDQwMCB8IOKAlCB8CkNvbXBhdGliaWxpZGFkZTogbyBlbWlzc29yIGF0dWFsIHRyYXRhIDQwOSBjb21vIGNvbmZpcm1hw6fDo287IG8gMjAwIGRlIHJlZW52aW8gdGFtYsOpbSDDqSBzdWNlc3NvLiBDb25mbGl0b3MgZmljYW0gdmlzw612ZWlzIG5vIG1vbml0b3IuCgojIyBTYWxkbyAoZm9udGUgb2ZpY2lhbCkKRXN0cmF0w6lnaWEgQjogc2FsZG8gYXJtYXplbmFkbyBlbSBgdGFsdm9fYWNjb3VudHMuYmFsYW5jZWAsIGFsdGVyYWRvIGFwZW5hcyBwZWxhIGZ1bsOnw6NvIHRyYW5zYWNpb25hbCBgbWVka29uX2luZ2VzdGAgKGxhbsOnYW1lbnRvICsgc2FsZG8gKyBhdWRpdG9yaWEgbmEgbWVzbWEgdHJhbnNhw6fDo28sIGNvbSBsb2NrIHBvciBleHRlcm5hbElkKS4KRW50cmEgbm8gY2FpeGEgc29tZW50ZSBzZSBgc2V0dGxlZD10cnVlYCAqKmUqKiBgc3RhdHVzPXBvc3RlZGAgKiplKiogYSBjb250YSBmb2kgaWRlbnRpZmljYWRhIGRlIGZvcm1hIMO6bmljYS4gRXN0b3JubyBzw7MgdGlyYSBkbyBjYWl4YSBzZSBhIHZlbmRhIG9yaWdpbmFsIGVudHJvdTsgY2FzbyBjb250csOhcmlvIMOpIGNhbmNlbGFtZW50byBkZSByZWNlYsOtdmVsLiBgYmFsYW5jZV9hcHBsaWVkYCBpbXBlZGUgYXBsaWNhw6fDo28gZHVwbGEuIFNhbGRvcyBoaXN0w7NyaWNvcyBuw6NvIGZvcmFtIGFsdGVyYWRvcy4KCiMjIENvbnRhCkNvcnJlc3BvbmTDqm5jaWEgw7puaWNhIChzZW0gZGlmZXJlbmNpYXIgbWFpw7pzY3VsYXMvZXNwYcOnb3MpIHBlbG8gbm9tZSBlbSBgYWNjb3VudExhYmVsYC4gQXVzZW50ZS9hbWLDrWd1YSDihpIgbGFuw6dhbWVudG8gc2VtIGNvbnRhLCBgaW50ZWdyYXRpb25faXNzdWVgLCBzZW0gZWZlaXRvIG5vIHNhbGRvLiBDb250YXMgbnVuY2Egc8OjbyBjcmlhZGFzIGF1dG9tYXRpY2FtZW50ZS4KCiMjIEltcGxhbnRhw6fDo28gLyByb2xsYmFjawpJbXBsYW50YcOnw6NvOiBkZWZpbmlyIGBNRURLT05fV09SS1NQQUNFX0lEYCwgcHVibGljYXIgYXDDs3MgaG9tb2xvZ2HDp8OjbyBjb25qdW50YTsgTUVES09OIHBhc3NhIGEgZW52aWFyIGBzZXR0bGVkYC9gcGF5bWVudE1ldGhvZGAuClJvbGxiYWNrOiByZXB1YmxpY2FyIGEgdmVyc8OjbyBhbnRlcmlvciBkbyBhcHA7IGFzIGNvbHVuYXMgbm92YXMgZSBhIHRhYmVsYSBgdGFsdm9faW50ZWdyYXRpb25fZXZlbnRzYCBzw6NvIGFkaXRpdmFzIGUgcG9kZW0gcGVybWFuZWNlci4K
+# Integração MEDKON → MEDKON FINANCE (contrato v1.1)
+
+## Endpoint
+`POST /api/public/medkon-sync` — `Authorization: Bearer <MEDKON_SYNC_SECRET>` (comparação em tempo constante).
+
+## Payload
+Campos v1 (inalterados): externalId (`medkon:sale:{order_id}` | `medkon:refund:{order_id}`), orderNo, kind, amountCents (negativo no estorno), date (data real AAAA-MM-DD), description, sublabel, category, accountLabel, status (`posted`|`pending`).
+Opcionais v1.1: `settled` (boolean, padrão **false**) — recebimento efetivamente confirmado (Pix/dinheiro confirmados, cartão liquidado); `paymentMethod` (`pix|cash|credit_card|debit_card|other`).
+Emissor v1 que não envia `settled` continua funcionando: os lançamentos são gravados, mas **não alteram saldo** até a homologação.
+
+## Respostas
+| Situação | HTTP | Corpo |
+|---|---|---|
+| Novo lançamento | 201 | `{ok:true, transactionId, balanceApplied, pendingAccount}` |
+| Reenvio equivalente | 200 | `{ok:true, duplicate:true, transactionId}` |
+| Mesmo externalId com dados diferentes | 409 | `{ok:false, error:"Conflict", transactionId}` (original preservado, ocorrência registrada) |
+| Estorno sem venda / acima da venda | 422 | `{ok:false, error:"sale_not_found"|"refund_exceeds_sale"}` — manter na fila e reenviar |
+| Segredo inválido | 401 | — |
+| Payload inválido | 400 | — |
+Compatibilidade: o emissor atual trata 409 como confirmação; o 200 de reenvio também é sucesso. Conflitos ficam visíveis no monitor.
+
+## Saldo (fonte oficial)
+Estratégia B: saldo armazenado em `talvo_accounts.balance`, alterado apenas pela função transacional `medkon_ingest` (lançamento + saldo + auditoria na mesma transação, com lock por externalId).
+Entra no caixa somente se `settled=true` **e** `status=posted` **e** a conta foi identificada de forma única. Estorno só tira do caixa se a venda original entrou; caso contrário é cancelamento de recebível. `balance_applied` impede aplicação dupla. Saldos históricos não foram alterados.
+
+## Conta
+Correspondência única (sem diferenciar maiúsculas/espaços) pelo nome em `accountLabel`. Ausente/ambígua → lançamento sem conta, `integration_issue`, sem efeito no saldo. Contas nunca são criadas automaticamente.
+
+## Implantação / rollback
+Implantação: definir `MEDKON_WORKSPACE_ID`, publicar após homologação conjunta; MEDKON passa a enviar `settled`/`paymentMethod`.
+Rollback: republicar a versão anterior do app; as colunas novas e a tabela `talvo_integration_events` são aditivas e podem permanecer.

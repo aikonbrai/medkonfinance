@@ -1,1 +1,52 @@
-Ly8gUHVyZSBNRURLT04gc3luYyBydWxlcyAobm8gSS9PKSBzbyB0aGV5IGNhbiBiZSB1bml0LXRlc3RlZC4KZXhwb3J0IGludGVyZmFjZSBGaW5hbmNpYWxGaWVsZHMgewogIGV4dGVybmFsSWQ6IHN0cmluZzsgb3JkZXJObzogbnVtYmVyOyBraW5kOiAic2FsZSIgfCAicmVmdW5kIjsgYW1vdW50Q2VudHM6IG51bWJlcjsKICBkYXRlOiBzdHJpbmc7IGFjY291bnRMYWJlbDogc3RyaW5nOyBzdGF0dXM6ICJwb3N0ZWQiIHwgInBlbmRpbmciOyBzZXR0bGVkOiBib29sZWFuOwp9CgovKiogTWF4IHxjZW50c3wgdGhhdCBmaXRzIHRhbHZvIE5VTUVSSUMoMTQsMikuICovCmV4cG9ydCBjb25zdCBNQVhfQUJTX0NFTlRTID0gOTlfOTk5Xzk5OV85OTlfOTk7CgovKiogUmVhbCBjYWxlbmRhciBkYXRlIGNoZWNrIGZvciBBQUFBLU1NLUREIChyZWplY3RzIDIwMjYtMDItMzApLiAqLwpleHBvcnQgZnVuY3Rpb24gaXNSZWFsRGF0ZShzOiBzdHJpbmcpOiBib29sZWFuIHsKICBpZiAoIS9eXGR7NH0tXGR7Mn0tXGR7Mn0kLy50ZXN0KHMpKSByZXR1cm4gZmFsc2U7CiAgY29uc3QgZCA9IG5ldyBEYXRlKGAke3N9VDAwOjAwOjAwWmApOwogIHJldHVybiAhTnVtYmVyLmlzTmFOKGQuZ2V0VGltZSgpKSAmJiBkLnRvSVNPU3RyaW5nKCkuc2xpY2UoMCwgMTApID09PSBzOwp9CgovKiogQ2Fub25pY2FsIHN0cmluZyBvZiB0aGUgZmllbGRzIHRoYXQgZGVjaWRlIG1vbmV5OyBlcXVhbCBzdHJpbmcgPSBsZWdpdGltYXRlIHJlc2VuZC4gKi8KZXhwb3J0IGZ1bmN0aW9uIGNhbm9uaWNhbEZpbmFuY2lhbChmOiBGaW5hbmNpYWxGaWVsZHMpOiBzdHJpbmcgewogIHJldHVybiBbZi5leHRlcm5hbElkLCBmLm9yZGVyTm8sIGYua2luZCwgZi5hbW91bnRDZW50cywgZi5kYXRlLAogICAgZi5hY2NvdW50TGFiZWwudHJpbSgpLnRvTG93ZXJDYXNlKCksIGYuc3RhdHVzLCBmLnNldHRsZWQgPyAxIDogMF0uam9pbigifCIpOwp9CgovKiogRGlzY291bnQgbWF0aCBpbiBjZW50cywgcm91bmRlZCBoYWxmLXVwIHRvIHRoZSBjZW50LiAqLwpleHBvcnQgZnVuY3Rpb24gYXBwbHlEaXNjb3VudENlbnRzKGdyb3NzQ2VudHM6IG51bWJlciwgZGlzY291bnRQY3Q6IG51bWJlcik6IG51bWJlciB7CiAgcmV0dXJuIGdyb3NzQ2VudHMgLSBNYXRoLnJvdW5kKChncm9zc0NlbnRzICogZGlzY291bnRQY3QpIC8gMTAwKTsKfQoKZXhwb3J0IHR5cGUgSW5nZXN0UmVzdWx0ID0KICB8IHsgcmVzdWx0OiAiY3JlYXRlZCI7IHRyYW5zYWN0aW9uSWQ6IHN0cmluZzsgYmFsYW5jZUFwcGxpZWQ6IGJvb2xlYW47IGlzc3VlOiBzdHJpbmcgfCBudWxsIH0KICB8IHsgcmVzdWx0OiAiZHVwbGljYXRlIjsgdHJhbnNhY3Rpb25JZDogc3RyaW5nIH0KICB8IHsgcmVzdWx0OiAiY29uZmxpY3QiOyB0cmFuc2FjdGlvbklkOiBzdHJpbmcgfQogIHwgeyByZXN1bHQ6ICJyZWplY3RlZCI7IHJlYXNvbjogInNhbGVfbm90X2ZvdW5kIiB8ICJyZWZ1bmRfZXhjZWVkc19zYWxlIiB9OwoKZXhwb3J0IGZ1bmN0aW9uIHRvSHR0cChyOiBJbmdlc3RSZXN1bHQpOiB7IHN0YXR1czogbnVtYmVyOyBib2R5OiBSZWNvcmQ8c3RyaW5nLCB1bmtub3duPiB9IHsKICBzd2l0Y2ggKHIucmVzdWx0KSB7CiAgICBjYXNlICJjcmVhdGVkIjoKICAgICAgcmV0dXJuIHsgc3RhdHVzOiAyMDEsIGJvZHk6IHsgb2s6IHRydWUsIHRyYW5zYWN0aW9uSWQ6IHIudHJhbnNhY3Rpb25JZCwgYmFsYW5jZUFwcGxpZWQ6IHIuYmFsYW5jZUFwcGxpZWQsIHBlbmRpbmdBY2NvdW50OiByLmlzc3VlICE9PSBudWxsIH0gfTsKICAgIGNhc2UgImR1cGxpY2F0ZSI6CiAgICAgIHJldHVybiB7IHN0YXR1czogMjAwLCBib2R5OiB7IG9rOiB0cnVlLCBkdXBsaWNhdGU6IHRydWUsIHRyYW5zYWN0aW9uSWQ6IHIudHJhbnNhY3Rpb25JZCB9IH07CiAgICBjYXNlICJjb25mbGljdCI6CiAgICAgIHJldHVybiB7IHN0YXR1czogNDA5LCBib2R5OiB7IG9rOiBmYWxzZSwgZXJyb3I6ICJDb25mbGljdCIsIHRyYW5zYWN0aW9uSWQ6IHIudHJhbnNhY3Rpb25JZCB9IH07CiAgICBjYXNlICJyZWplY3RlZCI6CiAgICAgIC8vIDQyMiBzbyB0aGUgc2VuZGVyIGtlZXBzIGl0IGluIGl0cyBxdWV1ZSBhbmQgcmV0cmllcyAoZS5nLiByZWZ1bmQgYXJyaXZpbmcgYmVmb3JlIGl0cyBzYWxlKS4KICAgICAgcmV0dXJuIHsgc3RhdHVzOiA0MjIsIGJvZHk6IHsgb2s6IGZhbHNlLCBlcnJvcjogci5yZWFzb24gfSB9OwogIH0KfQoKLyoqIFdoZXRoZXIgYSBNRURLT04gZXZlbnQgbWF5IGNoYW5nZSBjYXNoOiBvbmx5IGNvbmZpcm1lZCBzZXR0bGVtZW50LCBwb3N0ZWQsIHdpdGggYSByZXNvbHZlZCBhY2NvdW50LiAqLwpleHBvcnQgZnVuY3Rpb24gc2hvdWxkQXBwbHlCYWxhbmNlKGk6IHsgc2V0dGxlZDogYm9vbGVhbjsgc3RhdHVzOiAicG9zdGVkIiB8ICJwZW5kaW5nIjsgYWNjb3VudFJlc29sdmVkOiBib29sZWFuOyBraW5kOiAic2FsZSIgfCAicmVmdW5kIjsgc2FsZUJhbGFuY2VBcHBsaWVkPzogYm9vbGVhbiB9KTogYm9vbGVhbiB7CiAgY29uc3QgYmFzZSA9IGkuc2V0dGxlZCAmJiBpLnN0YXR1cyA9PT0gInBvc3RlZCIgJiYgaS5hY2NvdW50UmVzb2x2ZWQ7CiAgcmV0dXJuIGkua2luZCA9PT0gInJlZnVuZCIgPyBiYXNlICYmIGkuc2FsZUJhbGFuY2VBcHBsaWVkID09PSB0cnVlIDogYmFzZTsKfQo=
+// Pure MEDKON sync rules (no I/O) so they can be unit-tested.
+export interface FinancialFields {
+  externalId: string; orderNo: number; kind: "sale" | "refund"; amountCents: number;
+  date: string; accountLabel: string; status: "posted" | "pending"; settled: boolean;
+}
+
+/** Max |cents| that fits talvo NUMERIC(14,2). */
+export const MAX_ABS_CENTS = 99_999_999_999_99;
+
+/** Real calendar date check for AAAA-MM-DD (rejects 2026-02-30). */
+export function isRealDate(s: string): boolean {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(s)) return false;
+  const d = new Date(`${s}T00:00:00Z`);
+  return !Number.isNaN(d.getTime()) && d.toISOString().slice(0, 10) === s;
+}
+
+/** Canonical string of the fields that decide money; equal string = legitimate resend. */
+export function canonicalFinancial(f: FinancialFields): string {
+  return [f.externalId, f.orderNo, f.kind, f.amountCents, f.date,
+    f.accountLabel.trim().toLowerCase(), f.status, f.settled ? 1 : 0].join("|");
+}
+
+/** Discount math in cents, rounded half-up to the cent. */
+export function applyDiscountCents(grossCents: number, discountPct: number): number {
+  return grossCents - Math.round((grossCents * discountPct) / 100);
+}
+
+export type IngestResult =
+  | { result: "created"; transactionId: string; balanceApplied: boolean; issue: string | null }
+  | { result: "duplicate"; transactionId: string }
+  | { result: "conflict"; transactionId: string }
+  | { result: "rejected"; reason: "sale_not_found" | "refund_exceeds_sale" };
+
+export function toHttp(r: IngestResult): { status: number; body: Record<string, unknown> } {
+  switch (r.result) {
+    case "created":
+      return { status: 201, body: { ok: true, transactionId: r.transactionId, balanceApplied: r.balanceApplied, pendingAccount: r.issue !== null } };
+    case "duplicate":
+      return { status: 200, body: { ok: true, duplicate: true, transactionId: r.transactionId } };
+    case "conflict":
+      return { status: 409, body: { ok: false, error: "Conflict", transactionId: r.transactionId } };
+    case "rejected":
+      // 422 so the sender keeps it in its queue and retries (e.g. refund arriving before its sale).
+      return { status: 422, body: { ok: false, error: r.reason } };
+  }
+}
+
+/** Whether a MEDKON event may change cash: only confirmed settlement, posted, with a resolved account. */
+export function shouldApplyBalance(i: { settled: boolean; status: "posted" | "pending"; accountResolved: boolean; kind: "sale" | "refund"; saleBalanceApplied?: boolean }): boolean {
+  const base = i.settled && i.status === "posted" && i.accountResolved;
+  return i.kind === "refund" ? base && i.saleBalanceApplied === true : base;
+}

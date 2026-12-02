@@ -1,1 +1,36 @@
-aW1wb3J0IHsgZGVzY3JpYmUsIGV4cGVjdCwgaXQgfSBmcm9tICJ2aXRlc3QiOwppbXBvcnQgeyBhcHBseURpc2NvdW50Q2VudHMsIGNhbm9uaWNhbEZpbmFuY2lhbCwgaXNSZWFsRGF0ZSwgc2hvdWxkQXBwbHlCYWxhbmNlLCB0b0h0dHAgfSBmcm9tICJAL3NlcnZlci9tZWRrb24vcnVsZXMiOwppbXBvcnQgeyBjZW50c1RvRGVjaW1hbFN0cmluZyB9IGZyb20gIkAvc2VydmVyL21lZGtvbi9hbW91bnQiOwoKY29uc3QgYmFzZSA9IHsgZXh0ZXJuYWxJZDogIm1lZGtvbjpzYWxlOjEiLCBvcmRlck5vOiAxLCBraW5kOiAic2FsZSIgYXMgY29uc3QsIGFtb3VudENlbnRzOiAxNTAwMCwgZGF0ZTogIjIwMjYtMTItMDEiLCBhY2NvdW50TGFiZWw6ICJDYWl4YSIsIHN0YXR1czogInBvc3RlZCIgYXMgY29uc3QsIHNldHRsZWQ6IHRydWUgfTsKCmRlc2NyaWJlKCJ2YWxvcmVzIGRlIHZlbmRhIiwgKCkgPT4gewogIGl0KCJSJDE1MCBzZW0gZGVzY29udG8iLCAoKSA9PiBleHBlY3QoY2VudHNUb0RlY2ltYWxTdHJpbmcoYXBwbHlEaXNjb3VudENlbnRzKDE1MDAwLCAwKSkpLnRvQmUoIjE1MC4wMCIpKTsKICBpdCgiUiQxNTAgY29tIDEwJSA9IFIkMTM1IiwgKCkgPT4gZXhwZWN0KGNlbnRzVG9EZWNpbWFsU3RyaW5nKGFwcGx5RGlzY291bnRDZW50cygxNTAwMCwgMTApKSkudG9CZSgiMTM1LjAwIikpOwogIGl0KCJSJDE1MCBjb20gMTUlID0gUiQxMjcsNTAiLCAoKSA9PiBleHBlY3QoY2VudHNUb0RlY2ltYWxTdHJpbmcoYXBwbHlEaXNjb3VudENlbnRzKDE1MDAwLCAxNSkpKS50b0JlKCIxMjcuNTAiKSk7Cn0pOwoKZGVzY3JpYmUoImlkZW1wb3TDqm5jaWEiLCAoKSA9PiB7CiAgaXQoInJlZW52aW8gZXF1aXZhbGVudGUgdGVtIGEgbWVzbWEgYXNzaW5hdHVyYSIsICgpID0+IGV4cGVjdChjYW5vbmljYWxGaW5hbmNpYWwoeyAuLi5iYXNlLCBhY2NvdW50TGFiZWw6ICIgY2FpeGEgIiB9KSkudG9CZShjYW5vbmljYWxGaW5hbmNpYWwoYmFzZSkpKTsKICBpdCgidmFsb3IgZGlmZXJlbnRlIGdlcmEgY29uZmxpdG8iLCAoKSA9PiBleHBlY3QoY2Fub25pY2FsRmluYW5jaWFsKHsgLi4uYmFzZSwgYW1vdW50Q2VudHM6IDE0OTk5IH0pKS5ub3QudG9CZShjYW5vbmljYWxGaW5hbmNpYWwoYmFzZSkpKTsKICBpdCgibm92byA9IDIwMSwgcmVlbnZpbyA9IDIwMCwgY29uZmxpdG8gPSA0MDksIGVzdG9ybm8gYW50ZXMgZGEgdmVuZGEgPSA0MjIiLCAoKSA9PiB7CiAgICBleHBlY3QodG9IdHRwKHsgcmVzdWx0OiAiY3JlYXRlZCIsIHRyYW5zYWN0aW9uSWQ6ICJ0IiwgYmFsYW5jZUFwcGxpZWQ6IHRydWUsIGlzc3VlOiBudWxsIH0pLnN0YXR1cykudG9CZSgyMDEpOwogICAgZXhwZWN0KHRvSHR0cCh7IHJlc3VsdDogImR1cGxpY2F0ZSIsIHRyYW5zYWN0aW9uSWQ6ICJ0IiB9KS5zdGF0dXMpLnRvQmUoMjAwKTsKICAgIGV4cGVjdCh0b0h0dHAoeyByZXN1bHQ6ICJjb25mbGljdCIsIHRyYW5zYWN0aW9uSWQ6ICJ0IiB9KS5zdGF0dXMpLnRvQmUoNDA5KTsKICAgIGV4cGVjdCh0b0h0dHAoeyByZXN1bHQ6ICJyZWplY3RlZCIsIHJlYXNvbjogInNhbGVfbm90X2ZvdW5kIiB9KS5zdGF0dXMpLnRvQmUoNDIyKTsKICB9KTsKfSk7CgpkZXNjcmliZSgic2FsZG8iLCAoKSA9PiB7CiAgaXQoIlBpeCBjb25maXJtYWRvIGVudHJhIG5vIGNhaXhhIiwgKCkgPT4gZXhwZWN0KHNob3VsZEFwcGx5QmFsYW5jZSh7IHNldHRsZWQ6IHRydWUsIHN0YXR1czogInBvc3RlZCIsIGFjY291bnRSZXNvbHZlZDogdHJ1ZSwga2luZDogInNhbGUiIH0pKS50b0JlKHRydWUpKTsKICBpdCgiY2FydMOjbyBuw6NvIGxpcXVpZGFkbyBuw6NvIGVudHJhIiwgKCkgPT4gZXhwZWN0KHNob3VsZEFwcGx5QmFsYW5jZSh7IHNldHRsZWQ6IGZhbHNlLCBzdGF0dXM6ICJwb3N0ZWQiLCBhY2NvdW50UmVzb2x2ZWQ6IHRydWUsIGtpbmQ6ICJzYWxlIiB9KSkudG9CZShmYWxzZSkpOwogIGl0KCJwZW5kZW50ZSBuw6NvIGVudHJhIiwgKCkgPT4gZXhwZWN0KHNob3VsZEFwcGx5QmFsYW5jZSh7IHNldHRsZWQ6IHRydWUsIHN0YXR1czogInBlbmRpbmciLCBhY2NvdW50UmVzb2x2ZWQ6IHRydWUsIGtpbmQ6ICJzYWxlIiB9KSkudG9CZShmYWxzZSkpOwogIGl0KCJzZW0gY29udGEgZGVmaW5pZGEgbsOjbyBlbnRyYSIsICgpID0+IGV4cGVjdChzaG91bGRBcHBseUJhbGFuY2UoeyBzZXR0bGVkOiB0cnVlLCBzdGF0dXM6ICJwb3N0ZWQiLCBhY2NvdW50UmVzb2x2ZWQ6IGZhbHNlLCBraW5kOiAic2FsZSIgfSkpLnRvQmUoZmFsc2UpKTsKICBpdCgiZXN0b3JubyBkZSB2ZW5kYSBsaXF1aWRhZGEgc2FpIGRvIGNhaXhhIiwgKCkgPT4gZXhwZWN0KHNob3VsZEFwcGx5QmFsYW5jZSh7IHNldHRsZWQ6IHRydWUsIHN0YXR1czogInBvc3RlZCIsIGFjY291bnRSZXNvbHZlZDogdHJ1ZSwga2luZDogInJlZnVuZCIsIHNhbGVCYWxhbmNlQXBwbGllZDogdHJ1ZSB9KSkudG9CZSh0cnVlKSk7CiAgaXQoImNhbmNlbGFyIHJlY2Viw612ZWwgcGVuZGVudGUgbsOjbyBzYWkgZG8gY2FpeGEiLCAoKSA9PiBleHBlY3Qoc2hvdWxkQXBwbHlCYWxhbmNlKHsgc2V0dGxlZDogdHJ1ZSwgc3RhdHVzOiAicG9zdGVkIiwgYWNjb3VudFJlc29sdmVkOiB0cnVlLCBraW5kOiAicmVmdW5kIiwgc2FsZUJhbGFuY2VBcHBsaWVkOiBmYWxzZSB9KSkudG9CZShmYWxzZSkpOwp9KTsKCmRlc2NyaWJlKCJkYXRhcyIsICgpID0+IHsKICBpdCgicmVqZWl0YSBkYXRhIGluZXhpc3RlbnRlIiwgKCkgPT4gZXhwZWN0KGlzUmVhbERhdGUoIjIwMjYtMDItMzAiKSkudG9CZShmYWxzZSkpOwogIGl0KCJhY2VpdGEgZGF0YSByZWFsIiwgKCkgPT4gZXhwZWN0KGlzUmVhbERhdGUoIjIwMjYtMDItMjgiKSkudG9CZSh0cnVlKSk7Cn0pOwo=
+import { describe, expect, it } from "vitest";
+import { applyDiscountCents, canonicalFinancial, isRealDate, shouldApplyBalance, toHttp } from "@/server/medkon/rules";
+import { centsToDecimalString } from "@/server/medkon/amount";
+
+const base = { externalId: "medkon:sale:1", orderNo: 1, kind: "sale" as const, amountCents: 15000, date: "2026-12-01", accountLabel: "Caixa", status: "posted" as const, settled: true };
+
+describe("valores de venda", () => {
+  it("R$150 sem desconto", () => expect(centsToDecimalString(applyDiscountCents(15000, 0))).toBe("150.00"));
+  it("R$150 com 10% = R$135", () => expect(centsToDecimalString(applyDiscountCents(15000, 10))).toBe("135.00"));
+  it("R$150 com 15% = R$127,50", () => expect(centsToDecimalString(applyDiscountCents(15000, 15))).toBe("127.50"));
+});
+
+describe("idempotência", () => {
+  it("reenvio equivalente tem a mesma assinatura", () => expect(canonicalFinancial({ ...base, accountLabel: " caixa " })).toBe(canonicalFinancial(base)));
+  it("valor diferente gera conflito", () => expect(canonicalFinancial({ ...base, amountCents: 14999 })).not.toBe(canonicalFinancial(base)));
+  it("novo = 201, reenvio = 200, conflito = 409, estorno antes da venda = 422", () => {
+    expect(toHttp({ result: "created", transactionId: "t", balanceApplied: true, issue: null }).status).toBe(201);
+    expect(toHttp({ result: "duplicate", transactionId: "t" }).status).toBe(200);
+    expect(toHttp({ result: "conflict", transactionId: "t" }).status).toBe(409);
+    expect(toHttp({ result: "rejected", reason: "sale_not_found" }).status).toBe(422);
+  });
+});
+
+describe("saldo", () => {
+  it("Pix confirmado entra no caixa", () => expect(shouldApplyBalance({ settled: true, status: "posted", accountResolved: true, kind: "sale" })).toBe(true));
+  it("cartão não liquidado não entra", () => expect(shouldApplyBalance({ settled: false, status: "posted", accountResolved: true, kind: "sale" })).toBe(false));
+  it("pendente não entra", () => expect(shouldApplyBalance({ settled: true, status: "pending", accountResolved: true, kind: "sale" })).toBe(false));
+  it("sem conta definida não entra", () => expect(shouldApplyBalance({ settled: true, status: "posted", accountResolved: false, kind: "sale" })).toBe(false));
+  it("estorno de venda liquidada sai do caixa", () => expect(shouldApplyBalance({ settled: true, status: "posted", accountResolved: true, kind: "refund", saleBalanceApplied: true })).toBe(true));
+  it("cancelar recebível pendente não sai do caixa", () => expect(shouldApplyBalance({ settled: true, status: "posted", accountResolved: true, kind: "refund", saleBalanceApplied: false })).toBe(false));
+});
+
+describe("datas", () => {
+  it("rejeita data inexistente", () => expect(isRealDate("2026-02-30")).toBe(false));
+  it("aceita data real", () => expect(isRealDate("2026-02-28")).toBe(true));
+});
